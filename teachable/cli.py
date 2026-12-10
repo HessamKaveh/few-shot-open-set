@@ -12,7 +12,13 @@ from .memory import ObjectMemory
 
 def _images(paths):
     import cv2
-    return [cv2.cvtColor(cv2.imread(p), cv2.COLOR_BGR2RGB) for p in paths]
+    out = []
+    for p in paths:
+        im = cv2.imread(p)
+        if im is None:
+            raise SystemExit(f"cannot read image {p}")
+        out.append(cv2.cvtColor(im, cv2.COLOR_BGR2RGB))
+    return out
 
 
 def main(argv=None):

@@ -1,3 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "teachable"
+version = "2.0.0"
+description = "Teach a robot new objects from a few images, with a calibrated \"I don't know\""
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Hessam Kaveh"}]
+requires-python = ">=3.9"
+dependencies = ["numpy", "opencv-python"]
+
+[project.optional-dependencies]
+encoders = ["torch>=2.2", "torchvision", "transformers"]
+
+[project.scripts]
+teachable = "teachable.cli:main"
+
+[project.urls]
+Repository = "https://github.com/HessamKaveh/few-shot-open-set"
+
+[tool.setuptools]
+packages = ["teachable"]
+
+[tool.setuptools.package-data]
+teachable = ["thresholds/*.json"]
+
 [tool.ruff]
 line-length = 120
 
@@ -6,5 +35,5 @@ select = ["E", "F"]
 ignore = ["E501", "E702", "E741"]  # research code style: `a; b` one-liners, short names like `l`
 
 [tool.pytest.ini_options]
-pythonpath = ["src"]
+pythonpath = ["src", "."]
 testpaths = ["tests"]

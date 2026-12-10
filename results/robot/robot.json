@@ -1,0 +1,3422 @@
+{
+ "alpha": 0.05,
+ "episodes": 2000,
+ "folds": [
+  [
+   "plug adapter",
+   "scissors",
+   "can",
+   "ball",
+   "cup"
+  ],
+  [
+   "mobile phone",
+   "light bulb",
+   "glasses",
+   "marker",
+   "remote control"
+  ]
+ ],
+ "encoders": {
+  "resnet12_cifar": {
+   "proto_k1": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9518,
+      "episodes_below_90": 0.128,
+      "accuracy": 0.55837,
+      "accepted_and_correct": 0.54325,
+      "unknown_accepted": 0.89524,
+      "unknown_accepted_near": 0.9086320023495612,
+      "unknown_accepted_far": 0.8720964689476567,
+      "auroc": 0.6653609999999999
+     },
+     "cross": {
+      "taught_accepted": 0.99985,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.55837,
+      "accepted_and_correct": 0.55835,
+      "unknown_accepted": 0.99946,
+      "unknown_accepted_near": 0.999582362737981,
+      "unknown_accepted_far": 0.9992331813726025,
+      "auroc": 0.6653609999999999
+     },
+     "threshold": {
+      "same": 0.1826830878853798,
+      "cross": -0.04452121630311012
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.37715,
+      "episodes_below_90": 0.964,
+      "accuracy": 0.3911,
+      "accepted_and_correct": 0.18284,
+      "unknown_accepted": 0.29151,
+      "unknown_accepted_near": 0.307530957563054,
+      "unknown_accepted_far": 0.263188922480178,
+      "auroc": 0.5733790000000001
+     },
+     "cross": {
+      "taught_accepted": 0.9462600000000001,
+      "episodes_below_90": 0.175,
+      "accuracy": 0.3911,
+      "accepted_and_correct": 0.3769,
+      "unknown_accepted": 0.92483,
+      "unknown_accepted_near": 0.9305669722476129,
+      "unknown_accepted_far": 0.9147500818099668,
+      "auroc": 0.5733790000000001
+     },
+     "threshold": {
+      "same": 0.1826830878853798,
+      "cross": -0.04452121630311012
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.42649000000000004,
+      "episodes_below_90": 0.9855,
+      "accuracy": 0.38126000000000004,
+      "accepted_and_correct": 0.20109,
+      "unknown_accepted": 0.33881,
+      "unknown_accepted_near": 0.3477539156667998,
+      "unknown_accepted_far": 0.3228984593453589,
+      "auroc": 0.573871
+     },
+     "cross": {
+      "taught_accepted": 0.95996,
+      "episodes_below_90": 0.118,
+      "accuracy": 0.38126000000000004,
+      "accepted_and_correct": 0.37107,
+      "unknown_accepted": 0.94732,
+      "unknown_accepted_near": 0.9495201229555781,
+      "unknown_accepted_far": 0.9434362264013012,
+      "auroc": 0.573871
+     },
+     "threshold": {
+      "same": 0.1826830878853798,
+      "cross": -0.04452121630311012
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.38661,
+      "episodes_below_90": 0.9595,
+      "accuracy": 0.39009000000000005,
+      "accepted_and_correct": 0.185,
+      "unknown_accepted": 0.30086999999999997,
+      "unknown_accepted_near": 0.3126968869878074,
+      "unknown_accepted_far": 0.280278513288222,
+      "auroc": 0.56881
+     },
+     "cross": {
+      "taught_accepted": 0.9490700000000001,
+      "episodes_below_90": 0.17500000000000002,
+      "accuracy": 0.39009000000000005,
+      "accepted_and_correct": 0.37675000000000003,
+      "unknown_accepted": 0.92909,
+      "unknown_accepted_near": 0.9362007236788298,
+      "unknown_accepted_far": 0.9165849432839723,
+      "auroc": 0.56881
+     },
+     "threshold": {
+      "same": 0.1826830878853798,
+      "cross": -0.04452121630311012
+     }
+    }
+   },
+   "proto_k3": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9464699999999999,
+      "episodes_below_90": 0.162,
+      "accuracy": 0.70398,
+      "accepted_and_correct": 0.6816500000000001,
+      "unknown_accepted": 0.83426,
+      "unknown_accepted_near": 0.8614973699656854,
+      "unknown_accepted_far": 0.7881015830271069,
+      "auroc": 0.733468
+     },
+     "cross": {
+      "taught_accepted": 0.9999899999999999,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.70398,
+      "accepted_and_correct": 0.70397,
+      "unknown_accepted": 0.99982,
+      "unknown_accepted_near": 0.9999209860935525,
+      "unknown_accepted_far": 0.9996476058234453,
+      "auroc": 0.733468
+     },
+     "threshold": {
+      "same": 0.2576931416988373,
+      "cross": -0.07382248714566231
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.22904000000000002,
+      "episodes_below_90": 0.979,
+      "accuracy": 0.47,
+      "accepted_and_correct": 0.14450000000000002,
+      "unknown_accepted": 0.14811999999999997,
+      "unknown_accepted_near": 0.16140225329970853,
+      "unknown_accepted_far": 0.12458994442926666,
+      "auroc": 0.594286
+     },
+     "cross": {
+      "taught_accepted": 0.94454,
+      "episodes_below_90": 0.1925,
+      "accuracy": 0.47,
+      "accepted_and_correct": 0.45272999999999997,
+      "unknown_accepted": 0.91641,
+      "unknown_accepted_near": 0.9228921564248915,
+      "unknown_accepted_far": 0.9049389352395306,
+      "auroc": 0.594286
+     },
+     "threshold": {
+      "same": 0.2576931416988373,
+      "cross": -0.07382248714566231
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.27399,
+      "episodes_below_90": 0.9995,
+      "accuracy": 0.45423,
+      "accepted_and_correct": 0.16659,
+      "unknown_accepted": 0.17507,
+      "unknown_accepted_near": 0.18399230740468875,
+      "unknown_accepted_far": 0.15919257269221632,
+      "auroc": 0.591173
+     },
+     "cross": {
+      "taught_accepted": 0.9619800000000001,
+      "episodes_below_90": 0.1185,
+      "accuracy": 0.45423,
+      "accepted_and_correct": 0.44388,
+      "unknown_accepted": 0.9439,
+      "unknown_accepted_near": 0.9455884471348084,
+      "unknown_accepted_far": 0.9408866531425334,
+      "auroc": 0.591173
+     },
+     "threshold": {
+      "same": 0.2576931416988373,
+      "cross": -0.07382248714566231
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.24594,
+      "episodes_below_90": 0.9924999999999999,
+      "accuracy": 0.48219,
+      "accepted_and_correct": 0.15861,
+      "unknown_accepted": 0.14099,
+      "unknown_accepted_near": 0.15639146785990604,
+      "unknown_accepted_far": 0.11442759179008524,
+      "auroc": 0.614
+     },
+     "cross": {
+      "taught_accepted": 0.96599,
+      "episodes_below_90": 0.1045,
+      "accuracy": 0.48219,
+      "accepted_and_correct": 0.47201000000000004,
+      "unknown_accepted": 0.94423,
+      "unknown_accepted_near": 0.948249992023801,
+      "unknown_accepted_far": 0.9372900495261679,
+      "auroc": 0.614
+     },
+     "threshold": {
+      "same": 0.2576931416988373,
+      "cross": -0.07382248714566231
+     }
+    }
+   },
+   "proto_k5": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94807,
+      "episodes_below_90": 0.16,
+      "accuracy": 0.7577499999999999,
+      "accepted_and_correct": 0.73342,
+      "unknown_accepted": 0.80845,
+      "unknown_accepted_near": 0.8413858292179037,
+      "unknown_accepted_far": 0.7527301229298602,
+      "auroc": 0.762799
+     },
+     "cross": {
+      "taught_accepted": 0.9999899999999999,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.7577499999999999,
+      "accepted_and_correct": 0.7577499999999999,
+      "unknown_accepted": 0.9999,
+      "unknown_accepted_near": 0.9998879666980451,
+      "unknown_accepted_far": 0.9999202975557917,
+      "auroc": 0.762799
+     },
+     "threshold": {
+      "same": 0.285601943731308,
+      "cross": -0.08483749255537987
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.19523000000000001,
+      "episodes_below_90": 0.9855,
+      "accuracy": 0.49685,
+      "accepted_and_correct": 0.13058999999999998,
+      "unknown_accepted": 0.11794,
+      "unknown_accepted_near": 0.13010721633523192,
+      "unknown_accepted_far": 0.09636811783036967,
+      "auroc": 0.6040650000000001
+     },
+     "cross": {
+      "taught_accepted": 0.94414,
+      "episodes_below_90": 0.1865,
+      "accuracy": 0.49685,
+      "accepted_and_correct": 0.47853999999999997,
+      "unknown_accepted": 0.91333,
+      "unknown_accepted_near": 0.9206447966383118,
+      "unknown_accepted_far": 0.9004301703148407,
+      "auroc": 0.6040650000000001
+     },
+     "threshold": {
+      "same": 0.285601943731308,
+      "cross": -0.08483749255537987
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.2355,
+      "episodes_below_90": 1.0,
+      "accuracy": 0.48059,
+      "accepted_and_correct": 0.154,
+      "unknown_accepted": 0.13689,
+      "unknown_accepted_near": 0.146235292265488,
+      "unknown_accepted_far": 0.12030127748231811,
+      "auroc": 0.59765
+     },
+     "cross": {
+      "taught_accepted": 0.96056,
+      "episodes_below_90": 0.117,
+      "accuracy": 0.48059,
+      "accepted_and_correct": 0.46853,
+      "unknown_accepted": 0.94175,
+      "unknown_accepted_near": 0.9438645993021759,
+      "unknown_accepted_far": 0.9379718369062632,
+      "auroc": 0.59765
+     },
+     "threshold": {
+      "same": 0.285601943731308,
+      "cross": -0.08483749255537987
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.21397,
+      "episodes_below_90": 0.9984999999999999,
+      "accuracy": 0.52005,
+      "accepted_and_correct": 0.15111,
+      "unknown_accepted": 0.10702,
+      "unknown_accepted_near": 0.12071425865218188,
+      "unknown_accepted_far": 0.08340959688556598,
+      "auroc": 0.629017
+     },
+     "cross": {
+      "taught_accepted": 0.96695,
+      "episodes_below_90": 0.1,
+      "accuracy": 0.52005,
+      "accepted_and_correct": 0.5093,
+      "unknown_accepted": 0.9439,
+      "unknown_accepted_near": 0.9484169438395826,
+      "unknown_accepted_far": 0.936101570312872,
+      "auroc": 0.629017
+     },
+     "threshold": {
+      "same": 0.285601943731308,
+      "cross": -0.08483749255537987
+     }
+    }
+   },
+   "proto_k10": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9444600000000001,
+      "episodes_below_90": 0.181,
+      "accuracy": 0.80874,
+      "accepted_and_correct": 0.77827,
+      "unknown_accepted": 0.78213,
+      "unknown_accepted_near": 0.8151800018384284,
+      "unknown_accepted_far": 0.7248269229390296,
+      "auroc": 0.774904
+     },
+     "cross": {
+      "taught_accepted": 0.9999899999999999,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.80874,
+      "accepted_and_correct": 0.80874,
+      "unknown_accepted": 0.99997,
+      "unknown_accepted_near": 1.0,
+      "unknown_accepted_far": 0.9999181222707423,
+      "auroc": 0.774904
+     },
+     "threshold": {
+      "same": 0.31438106298446655,
+      "cross": -0.09482542052865028
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.16873,
+      "episodes_below_90": 0.987,
+      "accuracy": 0.52801,
+      "accepted_and_correct": 0.1202,
+      "unknown_accepted": 0.0925,
+      "unknown_accepted_near": 0.10346092007753162,
+      "unknown_accepted_far": 0.07303441422562738,
+      "auroc": 0.610766
+     },
+     "cross": {
+      "taught_accepted": 0.94154,
+      "episodes_below_90": 0.202,
+      "accuracy": 0.52801,
+      "accepted_and_correct": 0.50789,
+      "unknown_accepted": 0.90875,
+      "unknown_accepted_near": 0.9161634059125299,
+      "unknown_accepted_far": 0.8956734686525223,
+      "auroc": 0.610766
+     },
+     "threshold": {
+      "same": 0.31438106298446655,
+      "cross": -0.09482542052865028
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.20093,
+      "episodes_below_90": 1.0,
+      "accuracy": 0.50861,
+      "accepted_and_correct": 0.14133,
+      "unknown_accepted": 0.1066,
+      "unknown_accepted_near": 0.11488881257736383,
+      "unknown_accepted_far": 0.09188561141875469,
+      "auroc": 0.6042259999999999
+     },
+     "cross": {
+      "taught_accepted": 0.9598800000000001,
+      "episodes_below_90": 0.1225,
+      "accuracy": 0.50861,
+      "accepted_and_correct": 0.49623,
+      "unknown_accepted": 0.93882,
+      "unknown_accepted_near": 0.9417042571991396,
+      "unknown_accepted_far": 0.9337019573441526,
+      "auroc": 0.6042259999999999
+     },
+     "threshold": {
+      "same": 0.31438106298446655,
+      "cross": -0.09482542052865028
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.18893,
+      "episodes_below_90": 0.9995,
+      "accuracy": 0.56102,
+      "accepted_and_correct": 0.14421,
+      "unknown_accepted": 0.08065,
+      "unknown_accepted_near": 0.09285925797420497,
+      "unknown_accepted_far": 0.05959905828848993,
+      "auroc": 0.6422779999999999
+     },
+     "cross": {
+      "taught_accepted": 0.96565,
+      "episodes_below_90": 0.1115,
+      "accuracy": 0.56102,
+      "accepted_and_correct": 0.5487,
+      "unknown_accepted": 0.93764,
+      "unknown_accepted_near": 0.9446822282309588,
+      "unknown_accepted_far": 0.9254790406686033,
+      "auroc": 0.6422779999999999
+     },
+     "threshold": {
+      "same": 0.31438106298446655,
+      "cross": -0.09482542052865028
+     }
+    }
+   },
+   "nearest_k1": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9518,
+      "episodes_below_90": 0.128,
+      "accuracy": 0.55837,
+      "accepted_and_correct": 0.54325,
+      "unknown_accepted": 0.89524,
+      "unknown_accepted_near": 0.9086320023495612,
+      "unknown_accepted_far": 0.8720964689476567,
+      "auroc": 0.66536
+     },
+     "cross": {
+      "taught_accepted": 0.99985,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.55837,
+      "accepted_and_correct": 0.55835,
+      "unknown_accepted": 0.99946,
+      "unknown_accepted_near": 0.999582362737981,
+      "unknown_accepted_far": 0.9992331813726025,
+      "auroc": 0.66536
+     },
+     "threshold": {
+      "same": 0.18268311768770218,
+      "cross": -0.04452122375369072
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.37715,
+      "episodes_below_90": 0.964,
+      "accuracy": 0.3911,
+      "accepted_and_correct": 0.18284,
+      "unknown_accepted": 0.29151,
+      "unknown_accepted_near": 0.307530957563054,
+      "unknown_accepted_far": 0.263188922480178,
+      "auroc": 0.5733790000000001
+     },
+     "cross": {
+      "taught_accepted": 0.9462600000000001,
+      "episodes_below_90": 0.175,
+      "accuracy": 0.3911,
+      "accepted_and_correct": 0.3769,
+      "unknown_accepted": 0.92483,
+      "unknown_accepted_near": 0.9305669722476129,
+      "unknown_accepted_far": 0.9147500818099668,
+      "auroc": 0.5733790000000001
+     },
+     "threshold": {
+      "same": 0.18268311768770218,
+      "cross": -0.04452122375369072
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.42649000000000004,
+      "episodes_below_90": 0.9855,
+      "accuracy": 0.38126000000000004,
+      "accepted_and_correct": 0.20109,
+      "unknown_accepted": 0.33881,
+      "unknown_accepted_near": 0.3477539156667998,
+      "unknown_accepted_far": 0.3228984593453589,
+      "auroc": 0.5738715
+     },
+     "cross": {
+      "taught_accepted": 0.95996,
+      "episodes_below_90": 0.118,
+      "accuracy": 0.38126000000000004,
+      "accepted_and_correct": 0.37107,
+      "unknown_accepted": 0.94732,
+      "unknown_accepted_near": 0.9495201229555781,
+      "unknown_accepted_far": 0.9434362264013012,
+      "auroc": 0.5738715
+     },
+     "threshold": {
+      "same": 0.18268311768770218,
+      "cross": -0.04452122375369072
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.38661,
+      "episodes_below_90": 0.9595,
+      "accuracy": 0.39009000000000005,
+      "accepted_and_correct": 0.185,
+      "unknown_accepted": 0.30086999999999997,
+      "unknown_accepted_near": 0.3126968869878074,
+      "unknown_accepted_far": 0.280278513288222,
+      "auroc": 0.56881
+     },
+     "cross": {
+      "taught_accepted": 0.9490700000000001,
+      "episodes_below_90": 0.17500000000000002,
+      "accuracy": 0.39009000000000005,
+      "accepted_and_correct": 0.37675000000000003,
+      "unknown_accepted": 0.92909,
+      "unknown_accepted_near": 0.9362007236788298,
+      "unknown_accepted_far": 0.9165849432839723,
+      "auroc": 0.56881
+     },
+     "threshold": {
+      "same": 0.18268311768770218,
+      "cross": -0.04452122375369072
+     }
+    }
+   },
+   "nearest_k3": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9486,
+      "episodes_below_90": 0.1535,
+      "accuracy": 0.69363,
+      "accepted_and_correct": 0.6730400000000001,
+      "unknown_accepted": 0.82913,
+      "unknown_accepted_near": 0.8558844195864186,
+      "unknown_accepted_far": 0.7838030169149204,
+      "auroc": 0.7354829999999999
+     },
+     "cross": {
+      "taught_accepted": 0.99997,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.69363,
+      "accepted_and_correct": 0.69363,
+      "unknown_accepted": 0.99985,
+      "unknown_accepted_near": 0.999936788874842,
+      "unknown_accepted_far": 0.9997016629732485,
+      "auroc": 0.7354829999999999
+     },
+     "threshold": {
+      "same": 0.3103175461292267,
+      "cross": 0.03351694345474243
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.24684,
+      "episodes_below_90": 0.9844999999999999,
+      "accuracy": 0.44529,
+      "accepted_and_correct": 0.14656,
+      "unknown_accepted": 0.16183,
+      "unknown_accepted_near": 0.17518880218025407,
+      "unknown_accepted_far": 0.1381893427882638,
+      "auroc": 0.588507
+     },
+     "cross": {
+      "taught_accepted": 0.94939,
+      "episodes_below_90": 0.176,
+      "accuracy": 0.44529,
+      "accepted_and_correct": 0.43013,
+      "unknown_accepted": 0.92056,
+      "unknown_accepted_near": 0.9269019312437909,
+      "unknown_accepted_far": 0.9093230187727604,
+      "auroc": 0.588507
+     },
+     "threshold": {
+      "same": 0.3103175461292267,
+      "cross": 0.03351694345474243
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.28942999999999997,
+      "episodes_below_90": 0.999,
+      "accuracy": 0.43572,
+      "accepted_and_correct": 0.16718,
+      "unknown_accepted": 0.18906,
+      "unknown_accepted_near": 0.200566740988407,
+      "unknown_accepted_far": 0.16868139700641482,
+      "auroc": 0.585343
+     },
+     "cross": {
+      "taught_accepted": 0.96212,
+      "episodes_below_90": 0.10899999999999999,
+      "accuracy": 0.43572,
+      "accepted_and_correct": 0.42544000000000004,
+      "unknown_accepted": 0.9424699999999999,
+      "unknown_accepted_near": 0.9462053208593508,
+      "unknown_accepted_far": 0.9358335617815304,
+      "auroc": 0.585343
+     },
+     "threshold": {
+      "same": 0.3103175461292267,
+      "cross": 0.03351694345474243
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.30008,
+      "episodes_below_90": 0.9924999999999999,
+      "accuracy": 0.44656,
+      "accepted_and_correct": 0.16983,
+      "unknown_accepted": 0.19955,
+      "unknown_accepted_near": 0.21564653075223533,
+      "unknown_accepted_far": 0.17179615695985523,
+      "auroc": 0.5977429999999999
+     },
+     "cross": {
+      "taught_accepted": 0.98073,
+      "episodes_below_90": 0.0465,
+      "accuracy": 0.44656,
+      "accepted_and_correct": 0.44104,
+      "unknown_accepted": 0.96577,
+      "unknown_accepted_near": 0.9679584719197913,
+      "unknown_accepted_far": 0.9619973570170008,
+      "auroc": 0.5977429999999999
+     },
+     "threshold": {
+      "same": 0.3103175461292267,
+      "cross": 0.03351694345474243
+     }
+    }
+   },
+   "nearest_k5": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.95038,
+      "episodes_below_90": 0.133,
+      "accuracy": 0.75602,
+      "accepted_and_correct": 0.7333099999999999,
+      "unknown_accepted": 0.78763,
+      "unknown_accepted_near": 0.8206721582126945,
+      "unknown_accepted_far": 0.7316519974874299,
+      "auroc": 0.773521
+     },
+     "cross": {
+      "taught_accepted": 1.0,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.75602,
+      "accepted_and_correct": 0.75602,
+      "unknown_accepted": 0.99985,
+      "unknown_accepted_near": 0.9999044389010631,
+      "unknown_accepted_far": 0.9997571654187607,
+      "auroc": 0.773521
+     },
+     "threshold": {
+      "same": 0.36345577239990234,
+      "cross": 0.06596462428569794
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.20241,
+      "episodes_below_90": 0.9884999999999999,
+      "accuracy": 0.46763,
+      "accepted_and_correct": 0.12896,
+      "unknown_accepted": 0.12171,
+      "unknown_accepted_near": 0.13399121566432345,
+      "unknown_accepted_far": 0.1000240626379136,
+      "auroc": 0.596541
+     },
+     "cross": {
+      "taught_accepted": 0.94672,
+      "episodes_below_90": 0.193,
+      "accuracy": 0.46763,
+      "accepted_and_correct": 0.45154,
+      "unknown_accepted": 0.91445,
+      "unknown_accepted_near": 0.9222033636730849,
+      "unknown_accepted_far": 0.9007307206182131,
+      "auroc": 0.596541
+     },
+     "threshold": {
+      "same": 0.36345577239990234,
+      "cross": 0.06596462428569794
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.23741,
+      "episodes_below_90": 1.0,
+      "accuracy": 0.45962000000000003,
+      "accepted_and_correct": 0.14943,
+      "unknown_accepted": 0.14046,
+      "unknown_accepted_near": 0.15128360467656266,
+      "unknown_accepted_far": 0.12131101851344189,
+      "auroc": 0.5887805
+     },
+     "cross": {
+      "taught_accepted": 0.96017,
+      "episodes_below_90": 0.1225,
+      "accuracy": 0.45962000000000003,
+      "accepted_and_correct": 0.4478,
+      "unknown_accepted": 0.93655,
+      "unknown_accepted_near": 0.9408985321292294,
+      "unknown_accepted_far": 0.9288108814445236,
+      "auroc": 0.5887805
+     },
+     "threshold": {
+      "same": 0.36345577239990234,
+      "cross": 0.06596462428569794
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.25394,
+      "episodes_below_90": 0.9975,
+      "accuracy": 0.47275,
+      "accepted_and_correct": 0.15578999999999998,
+      "unknown_accepted": 0.15502,
+      "unknown_accepted_near": 0.16893597505044947,
+      "unknown_accepted_far": 0.13103448378494215,
+      "auroc": 0.6071345
+     },
+     "cross": {
+      "taught_accepted": 0.9818199999999999,
+      "episodes_below_90": 0.0485,
+      "accuracy": 0.47275,
+      "accepted_and_correct": 0.46726999999999996,
+      "unknown_accepted": 0.9672499999999999,
+      "unknown_accepted_near": 0.9692827702136824,
+      "unknown_accepted_far": 0.9637462795847421,
+      "auroc": 0.6071345
+     },
+     "threshold": {
+      "same": 0.36345577239990234,
+      "cross": 0.06596462428569794
+     }
+    }
+   },
+   "nearest_k10": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9481900000000001,
+      "episodes_below_90": 0.15100000000000002,
+      "accuracy": 0.83074,
+      "accepted_and_correct": 0.80152,
+      "unknown_accepted": 0.72322,
+      "unknown_accepted_near": 0.7592159082950527,
+      "unknown_accepted_far": 0.6607936388428783,
+      "auroc": 0.8081910000000001
+     },
+     "cross": {
+      "taught_accepted": 1.0,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.83074,
+      "accepted_and_correct": 0.83074,
+      "unknown_accepted": 0.99993,
+      "unknown_accepted_near": 0.9999684343434343,
+      "unknown_accepted_far": 0.9998634624255766,
+      "auroc": 0.8081910000000001
+     },
+     "threshold": {
+      "same": 0.428274929523468,
+      "cross": 0.10230294242501259
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.15665,
+      "episodes_below_90": 0.9975,
+      "accuracy": 0.49229,
+      "accepted_and_correct": 0.10832,
+      "unknown_accepted": 0.08237,
+      "unknown_accepted_near": 0.09286200524221683,
+      "unknown_accepted_far": 0.06386213594564816,
+      "auroc": 0.604908
+     },
+     "cross": {
+      "taught_accepted": 0.94721,
+      "episodes_below_90": 0.197,
+      "accuracy": 0.49229,
+      "accepted_and_correct": 0.47524,
+      "unknown_accepted": 0.9112100000000001,
+      "unknown_accepted_near": 0.9194291323148625,
+      "unknown_accepted_far": 0.8966160996010075,
+      "auroc": 0.604908
+     },
+     "threshold": {
+      "same": 0.428274929523468,
+      "cross": 0.10230294242501259
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.18035,
+      "episodes_below_90": 1.0,
+      "accuracy": 0.48450000000000004,
+      "accepted_and_correct": 0.12259,
+      "unknown_accepted": 0.0917,
+      "unknown_accepted_near": 0.10032463775531289,
+      "unknown_accepted_far": 0.07644781329385748,
+      "auroc": 0.595566
+     },
+     "cross": {
+      "taught_accepted": 0.95943,
+      "episodes_below_90": 0.11699999999999999,
+      "accuracy": 0.48450000000000004,
+      "accepted_and_correct": 0.47212,
+      "unknown_accepted": 0.93494,
+      "unknown_accepted_near": 0.9398474075619254,
+      "unknown_accepted_far": 0.9262221978544145,
+      "auroc": 0.595566
+     },
+     "threshold": {
+      "same": 0.428274929523468,
+      "cross": 0.10230294242501259
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.20377,
+      "episodes_below_90": 0.9995,
+      "accuracy": 0.50418,
+      "accepted_and_correct": 0.13613,
+      "unknown_accepted": 0.10943,
+      "unknown_accepted_near": 0.12308257160632671,
+      "unknown_accepted_far": 0.08588289918567552,
+      "auroc": 0.61392
+     },
+     "cross": {
+      "taught_accepted": 0.9841,
+      "episodes_below_90": 0.0395,
+      "accuracy": 0.50418,
+      "accepted_and_correct": 0.49896,
+      "unknown_accepted": 0.96868,
+      "unknown_accepted_near": 0.9715532251760746,
+      "unknown_accepted_far": 0.9637274394018763,
+      "auroc": 0.61392
+     },
+     "threshold": {
+      "same": 0.428274929523468,
+      "cross": 0.10230294242501259
+     }
+    }
+   }
+  },
+  "dinov2_vits14": {
+   "proto_k1": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9473199999999999,
+      "episodes_below_90": 0.1505,
+      "accuracy": 0.8387899999999999,
+      "accepted_and_correct": 0.80635,
+      "unknown_accepted": 0.62833,
+      "unknown_accepted_near": 0.8030016216393321,
+      "unknown_accepted_far": 0.32865820253899536,
+      "auroc": 0.841807
+     },
+     "cross": {
+      "taught_accepted": 0.99948,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.8387899999999999,
+      "accepted_and_correct": 0.83851,
+      "unknown_accepted": 0.9711000000000001,
+      "unknown_accepted_near": 0.9973462136813779,
+      "unknown_accepted_far": 0.9264282000731259,
+      "auroc": 0.841807
+     },
+     "threshold": {
+      "same": 0.5632975697517395,
+      "cross": 0.3392130583524704
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.5001599999999999,
+      "episodes_below_90": 0.9305,
+      "accuracy": 0.79823,
+      "accepted_and_correct": 0.44190999999999997,
+      "unknown_accepted": 0.17205,
+      "unknown_accepted_near": 0.2559530721355632,
+      "unknown_accepted_far": 0.02303986321974007,
+      "auroc": 0.778235
+     },
+     "cross": {
+      "taught_accepted": 0.94331,
+      "episodes_below_90": 0.1835,
+      "accuracy": 0.79823,
+      "accepted_and_correct": 0.7659800000000001,
+      "unknown_accepted": 0.73068,
+      "unknown_accepted_near": 0.8730726317972903,
+      "unknown_accepted_far": 0.480393873709429,
+      "auroc": 0.778235
+     },
+     "threshold": {
+      "same": 0.5632975697517395,
+      "cross": 0.3392130583524704
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.5120800000000001,
+      "episodes_below_90": 0.952,
+      "accuracy": 0.79686,
+      "accepted_and_correct": 0.4506,
+      "unknown_accepted": 0.17826,
+      "unknown_accepted_near": 0.2661883770768925,
+      "unknown_accepted_far": 0.02230074748250087,
+      "auroc": 0.7776669999999999
+     },
+     "cross": {
+      "taught_accepted": 0.9541,
+      "episodes_below_90": 0.1375,
+      "accuracy": 0.79686,
+      "accepted_and_correct": 0.7714300000000001,
+      "unknown_accepted": 0.74489,
+      "unknown_accepted_near": 0.8853965848733939,
+      "unknown_accepted_far": 0.4963299340241607,
+      "auroc": 0.7776669999999999
+     },
+     "threshold": {
+      "same": 0.5632975697517395,
+      "cross": 0.3392130583524704
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.50899,
+      "episodes_below_90": 0.9319999999999999,
+      "accuracy": 0.7910200000000001,
+      "accepted_and_correct": 0.44159000000000004,
+      "unknown_accepted": 0.17713,
+      "unknown_accepted_near": 0.26808632070793775,
+      "unknown_accepted_far": 0.02060981988166454,
+      "auroc": 0.7755259999999999
+     },
+     "cross": {
+      "taught_accepted": 0.9449000000000001,
+      "episodes_below_90": 0.17350000000000002,
+      "accuracy": 0.7910200000000001,
+      "accepted_and_correct": 0.75949,
+      "unknown_accepted": 0.73453,
+      "unknown_accepted_near": 0.8747081044837981,
+      "unknown_accepted_far": 0.49145690998441804,
+      "auroc": 0.7755259999999999
+     },
+     "threshold": {
+      "same": 0.5632975697517395,
+      "cross": 0.3392130583524704
+     }
+    }
+   },
+   "proto_k3": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94257,
+      "episodes_below_90": 0.1545,
+      "accuracy": 0.91618,
+      "accepted_and_correct": 0.87629,
+      "unknown_accepted": 0.46936,
+      "unknown_accepted_near": 0.6625744988260791,
+      "unknown_accepted_far": 0.141683614313632,
+      "auroc": 0.893093
+     },
+     "cross": {
+      "taught_accepted": 0.99977,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.91618,
+      "accepted_and_correct": 0.9160900000000001,
+      "unknown_accepted": 0.95776,
+      "unknown_accepted_near": 0.9977712434531334,
+      "unknown_accepted_far": 0.8900307512132177,
+      "auroc": 0.893093
+     },
+     "threshold": {
+      "same": 0.6684669852256775,
+      "cross": 0.3904441297054291
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.32372,
+      "episodes_below_90": 0.973,
+      "accuracy": 0.86504,
+      "accepted_and_correct": 0.30445,
+      "unknown_accepted": 0.07144,
+      "unknown_accepted_near": 0.11012922431666086,
+      "unknown_accepted_far": 0.0024491652381195416,
+      "auroc": 0.8070199999999998
+     },
+     "cross": {
+      "taught_accepted": 0.93555,
+      "episodes_below_90": 0.1995,
+      "accuracy": 0.86504,
+      "accepted_and_correct": 0.82077,
+      "unknown_accepted": 0.67109,
+      "unknown_accepted_near": 0.8407264221820603,
+      "unknown_accepted_far": 0.372998898192375,
+      "auroc": 0.8070199999999998
+     },
+     "threshold": {
+      "same": 0.6684669852256775,
+      "cross": 0.3904441297054291
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.33802,
+      "episodes_below_90": 0.9904999999999999,
+      "accuracy": 0.86397,
+      "accepted_and_correct": 0.31787,
+      "unknown_accepted": 0.06822,
+      "unknown_accepted_near": 0.10548831941686626,
+      "unknown_accepted_far": 0.0019956320704717,
+      "auroc": 0.807981
+     },
+     "cross": {
+      "taught_accepted": 0.94859,
+      "episodes_below_90": 0.14650000000000002,
+      "accuracy": 0.86397,
+      "accepted_and_correct": 0.82944,
+      "unknown_accepted": 0.68669,
+      "unknown_accepted_near": 0.8531358985813272,
+      "unknown_accepted_far": 0.39235859056600325,
+      "auroc": 0.807981
+     },
+     "threshold": {
+      "same": 0.6684669852256775,
+      "cross": 0.3904441297054291
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.43037000000000003,
+      "episodes_below_90": 0.9665,
+      "accuracy": 0.87951,
+      "accepted_and_correct": 0.40396,
+      "unknown_accepted": 0.10155,
+      "unknown_accepted_near": 0.15852094350458232,
+      "unknown_accepted_far": 0.003530435973141578,
+      "auroc": 0.816727
+     },
+     "cross": {
+      "taught_accepted": 0.96768,
+      "episodes_below_90": 0.0925,
+      "accuracy": 0.87951,
+      "accepted_and_correct": 0.8574999999999999,
+      "unknown_accepted": 0.74246,
+      "unknown_accepted_near": 0.908937430706771,
+      "unknown_accepted_far": 0.45521989142340114,
+      "auroc": 0.816727
+     },
+     "threshold": {
+      "same": 0.6684669852256775,
+      "cross": 0.3904441297054291
+     }
+    }
+   },
+   "proto_k5": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94721,
+      "episodes_below_90": 0.11399999999999999,
+      "accuracy": 0.9385300000000001,
+      "accepted_and_correct": 0.90003,
+      "unknown_accepted": 0.44698000000000004,
+      "unknown_accepted_near": 0.6370862037512589,
+      "unknown_accepted_far": 0.12440063530808167,
+      "auroc": 0.9037
+     },
+     "cross": {
+      "taught_accepted": 0.99988,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.9385300000000001,
+      "accepted_and_correct": 0.9384399999999999,
+      "unknown_accepted": 0.95579,
+      "unknown_accepted_near": 0.9979493654523874,
+      "unknown_accepted_far": 0.8842045560269032,
+      "auroc": 0.9037
+     },
+     "threshold": {
+      "same": 0.6888615787029266,
+      "cross": 0.40103717148303986
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.29072,
+      "episodes_below_90": 0.979,
+      "accuracy": 0.8839,
+      "accepted_and_correct": 0.27709,
+      "unknown_accepted": 0.05733,
+      "unknown_accepted_near": 0.08846406123925529,
+      "unknown_accepted_far": 0.00182661390799456,
+      "auroc": 0.814237
+     },
+     "cross": {
+      "taught_accepted": 0.93598,
+      "episodes_below_90": 0.191,
+      "accuracy": 0.8839,
+      "accepted_and_correct": 0.8375699999999999,
+      "unknown_accepted": 0.66092,
+      "unknown_accepted_near": 0.8357457653864819,
+      "unknown_accepted_far": 0.35377981560483834,
+      "auroc": 0.814237
+     },
+     "threshold": {
+      "same": 0.6888615787029266,
+      "cross": 0.40103717148303986
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.30768,
+      "episodes_below_90": 0.994,
+      "accuracy": 0.88026,
+      "accepted_and_correct": 0.29347,
+      "unknown_accepted": 0.05412,
+      "unknown_accepted_near": 0.08388999529667363,
+      "unknown_accepted_far": 0.0012295081967213116,
+      "auroc": 0.8112710000000001
+     },
+     "cross": {
+      "taught_accepted": 0.9479599999999999,
+      "episodes_below_90": 0.14,
+      "accuracy": 0.88026,
+      "accepted_and_correct": 0.8446899999999999,
+      "unknown_accepted": 0.67818,
+      "unknown_accepted_near": 0.8495253281012927,
+      "unknown_accepted_far": 0.3752034102746861,
+      "auroc": 0.8112710000000001
+     },
+     "threshold": {
+      "same": 0.6888615787029266,
+      "cross": 0.40103717148303986
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.42125999999999997,
+      "episodes_below_90": 0.9675,
+      "accuracy": 0.9015,
+      "accepted_and_correct": 0.40191,
+      "unknown_accepted": 0.08599,
+      "unknown_accepted_near": 0.1346936641063068,
+      "unknown_accepted_far": 0.002190580503833516,
+      "auroc": 0.827718
+     },
+     "cross": {
+      "taught_accepted": 0.96913,
+      "episodes_below_90": 0.0895,
+      "accuracy": 0.9015,
+      "accepted_and_correct": 0.87984,
+      "unknown_accepted": 0.74251,
+      "unknown_accepted_near": 0.9121248394789947,
+      "unknown_accepted_far": 0.44985037977998954,
+      "auroc": 0.827718
+     },
+     "threshold": {
+      "same": 0.6888615787029266,
+      "cross": 0.40103717148303986
+     }
+    }
+   },
+   "proto_k10": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94326,
+      "episodes_below_90": 0.128,
+      "accuracy": 0.95624,
+      "accepted_and_correct": 0.91108,
+      "unknown_accepted": 0.40706,
+      "unknown_accepted_near": 0.5866100534178851,
+      "unknown_accepted_far": 0.09568741440259285,
+      "auroc": 0.9128120000000001
+     },
+     "cross": {
+      "taught_accepted": 0.9998199999999999,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.95624,
+      "accepted_and_correct": 0.95609,
+      "unknown_accepted": 0.9589799999999999,
+      "unknown_accepted_near": 0.9975695687970152,
+      "unknown_accepted_far": 0.8920468655514207,
+      "auroc": 0.9128120000000001
+     },
+     "threshold": {
+      "same": 0.7119541168212891,
+      "cross": 0.4098130762577057
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.24749,
+      "episodes_below_90": 0.9855,
+      "accuracy": 0.8988499999999999,
+      "accepted_and_correct": 0.2385,
+      "unknown_accepted": 0.04267,
+      "unknown_accepted_near": 0.06618722514834918,
+      "unknown_accepted_far": 0.0007250464590544869,
+      "auroc": 0.819897
+     },
+     "cross": {
+      "taught_accepted": 0.9357,
+      "episodes_below_90": 0.192,
+      "accuracy": 0.8988499999999999,
+      "accepted_and_correct": 0.8515299999999999,
+      "unknown_accepted": 0.65311,
+      "unknown_accepted_near": 0.8324807882976095,
+      "unknown_accepted_far": 0.338002110547031,
+      "auroc": 0.819897
+     },
+     "threshold": {
+      "same": 0.7119541168212891,
+      "cross": 0.4098130762577057
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.26455,
+      "episodes_below_90": 0.996,
+      "accuracy": 0.8984099999999999,
+      "accepted_and_correct": 0.25495,
+      "unknown_accepted": 0.03898,
+      "unknown_accepted_near": 0.06063125921232075,
+      "unknown_accepted_far": 0.0005191256830601093,
+      "auroc": 0.817688
+     },
+     "cross": {
+      "taught_accepted": 0.94774,
+      "episodes_below_90": 0.139,
+      "accuracy": 0.8984099999999999,
+      "accepted_and_correct": 0.86,
+      "unknown_accepted": 0.67108,
+      "unknown_accepted_near": 0.8456965941226131,
+      "unknown_accepted_far": 0.36230568196355795,
+      "auroc": 0.817688
+     },
+     "threshold": {
+      "same": 0.7119541168212891,
+      "cross": 0.4098130762577057
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.38792,
+      "episodes_below_90": 0.9795,
+      "accuracy": 0.92283,
+      "accepted_and_correct": 0.37673,
+      "unknown_accepted": 0.06607,
+      "unknown_accepted_near": 0.10410602761360102,
+      "unknown_accepted_far": 0.0006297918948521358,
+      "auroc": 0.836935
+     },
+     "cross": {
+      "taught_accepted": 0.97041,
+      "episodes_below_90": 0.08449999999999999,
+      "accuracy": 0.92283,
+      "accepted_and_correct": 0.90114,
+      "unknown_accepted": 0.74134,
+      "unknown_accepted_near": 0.9152761360101458,
+      "unknown_accepted_far": 0.4412087480356207,
+      "auroc": 0.836935
+     },
+     "threshold": {
+      "same": 0.7119541168212891,
+      "cross": 0.4098130762577057
+     }
+    }
+   },
+   "nearest_k1": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9473199999999999,
+      "episodes_below_90": 0.1505,
+      "accuracy": 0.8387899999999999,
+      "accepted_and_correct": 0.80635,
+      "unknown_accepted": 0.62833,
+      "unknown_accepted_near": 0.8030016216393321,
+      "unknown_accepted_far": 0.32865820253899536,
+      "auroc": 0.841807
+     },
+     "cross": {
+      "taught_accepted": 0.99948,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.8387899999999999,
+      "accepted_and_correct": 0.83851,
+      "unknown_accepted": 0.9711000000000001,
+      "unknown_accepted_near": 0.9973462136813779,
+      "unknown_accepted_far": 0.9264282000731259,
+      "auroc": 0.841807
+     },
+     "threshold": {
+      "same": 0.5632975995540619,
+      "cross": 0.339213028550148
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.5001599999999999,
+      "episodes_below_90": 0.9305,
+      "accuracy": 0.79823,
+      "accepted_and_correct": 0.44190999999999997,
+      "unknown_accepted": 0.17205,
+      "unknown_accepted_near": 0.2559530721355632,
+      "unknown_accepted_far": 0.02303986321974007,
+      "auroc": 0.778235
+     },
+     "cross": {
+      "taught_accepted": 0.94331,
+      "episodes_below_90": 0.1835,
+      "accuracy": 0.79823,
+      "accepted_and_correct": 0.7659800000000001,
+      "unknown_accepted": 0.73068,
+      "unknown_accepted_near": 0.8730726317972903,
+      "unknown_accepted_far": 0.480393873709429,
+      "auroc": 0.778235
+     },
+     "threshold": {
+      "same": 0.5632975995540619,
+      "cross": 0.339213028550148
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.5120800000000001,
+      "episodes_below_90": 0.952,
+      "accuracy": 0.79686,
+      "accepted_and_correct": 0.4506,
+      "unknown_accepted": 0.17826,
+      "unknown_accepted_near": 0.2661883770768925,
+      "unknown_accepted_far": 0.02230074748250087,
+      "auroc": 0.7776669999999999
+     },
+     "cross": {
+      "taught_accepted": 0.9541,
+      "episodes_below_90": 0.1375,
+      "accuracy": 0.79686,
+      "accepted_and_correct": 0.7714300000000001,
+      "unknown_accepted": 0.74489,
+      "unknown_accepted_near": 0.8853965848733939,
+      "unknown_accepted_far": 0.4963299340241607,
+      "auroc": 0.7776669999999999
+     },
+     "threshold": {
+      "same": 0.5632975995540619,
+      "cross": 0.339213028550148
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.50899,
+      "episodes_below_90": 0.9319999999999999,
+      "accuracy": 0.7910200000000001,
+      "accepted_and_correct": 0.44159000000000004,
+      "unknown_accepted": 0.17713,
+      "unknown_accepted_near": 0.26808632070793775,
+      "unknown_accepted_far": 0.02060981988166454,
+      "auroc": 0.7755259999999999
+     },
+     "cross": {
+      "taught_accepted": 0.9449000000000001,
+      "episodes_below_90": 0.17350000000000002,
+      "accuracy": 0.7910200000000001,
+      "accepted_and_correct": 0.75949,
+      "unknown_accepted": 0.73453,
+      "unknown_accepted_near": 0.8747081044837981,
+      "unknown_accepted_far": 0.49145690998441804,
+      "auroc": 0.7755259999999999
+     },
+     "threshold": {
+      "same": 0.5632975995540619,
+      "cross": 0.339213028550148
+     }
+    }
+   },
+   "nearest_k3": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94189,
+      "episodes_below_90": 0.1565,
+      "accuracy": 0.91717,
+      "accepted_and_correct": 0.87651,
+      "unknown_accepted": 0.45045,
+      "unknown_accepted_near": 0.6384025927849015,
+      "unknown_accepted_far": 0.13180167512880211,
+      "auroc": 0.8993849999999999
+     },
+     "cross": {
+      "taught_accepted": 0.99988,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.91717,
+      "accepted_and_correct": 0.9171,
+      "unknown_accepted": 0.9531799999999999,
+      "unknown_accepted_near": 0.9969018082896876,
+      "unknown_accepted_far": 0.8791290312023712,
+      "auroc": 0.8993849999999999
+     },
+     "threshold": {
+      "same": 0.6750146448612213,
+      "cross": 0.40669530630111694
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.34145000000000003,
+      "episodes_below_90": 0.9704999999999999,
+      "accuracy": 0.8718699999999999,
+      "accepted_and_correct": 0.32206,
+      "unknown_accepted": 0.07242,
+      "unknown_accepted_near": 0.11190011502705964,
+      "unknown_accepted_far": 0.0019713349885466048,
+      "auroc": 0.8113605
+     },
+     "cross": {
+      "taught_accepted": 0.93283,
+      "episodes_below_90": 0.215,
+      "accuracy": 0.8718699999999999,
+      "accepted_and_correct": 0.82499,
+      "unknown_accepted": 0.65868,
+      "unknown_accepted_near": 0.8294799268352473,
+      "unknown_accepted_far": 0.35845032408755617,
+      "auroc": 0.8113605
+     },
+     "threshold": {
+      "same": 0.6750146448612213,
+      "cross": 0.40669530630111694
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.35088,
+      "episodes_below_90": 0.9924999999999999,
+      "accuracy": 0.87188,
+      "accepted_and_correct": 0.33209,
+      "unknown_accepted": 0.06812,
+      "unknown_accepted_near": 0.10582878908041114,
+      "unknown_accepted_far": 0.00106667032183782,
+      "auroc": 0.808397
+     },
+     "cross": {
+      "taught_accepted": 0.95105,
+      "episodes_below_90": 0.139,
+      "accuracy": 0.87188,
+      "accepted_and_correct": 0.83867,
+      "unknown_accepted": 0.6781699999999999,
+      "unknown_accepted_near": 0.847786976705743,
+      "unknown_accepted_far": 0.37823610578065314,
+      "auroc": 0.808397
+     },
+     "threshold": {
+      "same": 0.6750146448612213,
+      "cross": 0.40669530630111694
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.38851,
+      "episodes_below_90": 0.9775,
+      "accuracy": 0.86574,
+      "accepted_and_correct": 0.36257,
+      "unknown_accepted": 0.08584,
+      "unknown_accepted_near": 0.13435896285484114,
+      "unknown_accepted_far": 0.0023810062383923043,
+      "auroc": 0.8085389999999999
+     },
+     "cross": {
+      "taught_accepted": 0.9551000000000001,
+      "episodes_below_90": 0.126,
+      "accuracy": 0.86574,
+      "accepted_and_correct": 0.83564,
+      "unknown_accepted": 0.71042,
+      "unknown_accepted_near": 0.8796856380560407,
+      "unknown_accepted_far": 0.4184090313824468,
+      "auroc": 0.8085389999999999
+     },
+     "threshold": {
+      "same": 0.6750146448612213,
+      "cross": 0.40669530630111694
+     }
+    }
+   },
+   "nearest_k5": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94272,
+      "episodes_below_90": 0.15400000000000003,
+      "accuracy": 0.94274,
+      "accepted_and_correct": 0.89958,
+      "unknown_accepted": 0.38525,
+      "unknown_accepted_near": 0.557122099659517,
+      "unknown_accepted_far": 0.09337033711085646,
+      "auroc": 0.920444
+     },
+     "cross": {
+      "taught_accepted": 0.99995,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.94274,
+      "accepted_and_correct": 0.9427,
+      "unknown_accepted": 0.94903,
+      "unknown_accepted_near": 0.9964101352293294,
+      "unknown_accepted_far": 0.8686537813659528,
+      "auroc": 0.920444
+     },
+     "threshold": {
+      "same": 0.7144598066806793,
+      "cross": 0.42766276001930237
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.26993,
+      "episodes_below_90": 0.984,
+      "accuracy": 0.8923099999999999,
+      "accepted_and_correct": 0.25844,
+      "unknown_accepted": 0.04494,
+      "unknown_accepted_near": 0.0698913644353005,
+      "unknown_accepted_far": 0.0003497113384110553,
+      "auroc": 0.8210055
+     },
+     "cross": {
+      "taught_accepted": 0.9318599999999999,
+      "episodes_below_90": 0.207,
+      "accuracy": 0.8923099999999999,
+      "accepted_and_correct": 0.8422499999999999,
+      "unknown_accepted": 0.64552,
+      "unknown_accepted_near": 0.8192976997565475,
+      "unknown_accepted_far": 0.34010782403501766,
+      "auroc": 0.8210055
+     },
+     "threshold": {
+      "same": 0.7144598066806793,
+      "cross": 0.42766276001930237
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.2762,
+      "episodes_below_90": 0.996,
+      "accuracy": 0.8914,
+      "accepted_and_correct": 0.26647,
+      "unknown_accepted": 0.04057,
+      "unknown_accepted_near": 0.06325349158025863,
+      "unknown_accepted_far": 0.0002185792349726776,
+      "auroc": 0.8159375
+     },
+     "cross": {
+      "taught_accepted": 0.95121,
+      "episodes_below_90": 0.137,
+      "accuracy": 0.8914,
+      "accepted_and_correct": 0.85734,
+      "unknown_accepted": 0.66195,
+      "unknown_accepted_near": 0.8386442022154832,
+      "unknown_accepted_far": 0.3495578156697187,
+      "auroc": 0.8159375
+     },
+     "threshold": {
+      "same": 0.7144598066806793,
+      "cross": 0.42766276001930237
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.32213,
+      "episodes_below_90": 0.9904999999999999,
+      "accuracy": 0.89046,
+      "accepted_and_correct": 0.30701,
+      "unknown_accepted": 0.055170000000000004,
+      "unknown_accepted_near": 0.08704268462906686,
+      "unknown_accepted_far": 0.0003559693318729463,
+      "auroc": 0.819193
+     },
+     "cross": {
+      "taught_accepted": 0.95391,
+      "episodes_below_90": 0.127,
+      "accuracy": 0.89046,
+      "accepted_and_correct": 0.85792,
+      "unknown_accepted": 0.7005399999999999,
+      "unknown_accepted_near": 0.8731652249686934,
+      "unknown_accepted_far": 0.4027320348588028,
+      "auroc": 0.819193
+     },
+     "threshold": {
+      "same": 0.7144598066806793,
+      "cross": 0.42766276001930237
+     }
+    }
+   },
+   "nearest_k10": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94207,
+      "episodes_below_90": 0.156,
+      "accuracy": 0.96724,
+      "accepted_and_correct": 0.9183600000000001,
+      "unknown_accepted": 0.29251,
+      "unknown_accepted_near": 0.43546343815558675,
+      "unknown_accepted_far": 0.044577038263983,
+      "auroc": 0.940266
+     },
+     "cross": {
+      "taught_accepted": 0.9999100000000001,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.96724,
+      "accepted_and_correct": 0.96719,
+      "unknown_accepted": 0.95067,
+      "unknown_accepted_near": 0.9951547463287143,
+      "unknown_accepted_far": 0.8735260664271731,
+      "auroc": 0.940266
+     },
+     "threshold": {
+      "same": 0.7613119781017303,
+      "cross": 0.4504037946462631
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.18237,
+      "episodes_below_90": 0.993,
+      "accuracy": 0.91151,
+      "accepted_and_correct": 0.17721,
+      "unknown_accepted": 0.02275,
+      "unknown_accepted_near": 0.03544535023705102,
+      "unknown_accepted_far": 0.0,
+      "auroc": 0.8284024999999999
+     },
+     "cross": {
+      "taught_accepted": 0.93028,
+      "episodes_below_90": 0.2085,
+      "accuracy": 0.91151,
+      "accepted_and_correct": 0.85834,
+      "unknown_accepted": 0.63391,
+      "unknown_accepted_near": 0.8105103370521115,
+      "unknown_accepted_far": 0.3234605615916467,
+      "auroc": 0.8284024999999999
+     },
+     "threshold": {
+      "same": 0.7613119781017303,
+      "cross": 0.4504037946462631
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.18671000000000001,
+      "episodes_below_90": 0.9984999999999999,
+      "accuracy": 0.9107700000000001,
+      "accepted_and_correct": 0.18247999999999998,
+      "unknown_accepted": 0.0188,
+      "unknown_accepted_near": 0.029327266895076465,
+      "unknown_accepted_far": 5.46448087431694e-05,
+      "auroc": 0.824001
+     },
+     "cross": {
+      "taught_accepted": 0.9528000000000001,
+      "episodes_below_90": 0.14100000000000001,
+      "accuracy": 0.9107700000000001,
+      "accepted_and_correct": 0.87534,
+      "unknown_accepted": 0.65198,
+      "unknown_accepted_near": 0.8308662287390953,
+      "unknown_accepted_far": 0.33572207906135204,
+      "auroc": 0.824001
+     },
+     "threshold": {
+      "same": 0.7613119781017303,
+      "cross": 0.4504037946462631
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.23295000000000002,
+      "episodes_below_90": 0.9984999999999999,
+      "accuracy": 0.91326,
+      "accepted_and_correct": 0.22584,
+      "unknown_accepted": 0.02778,
+      "unknown_accepted_near": 0.04390981311765691,
+      "unknown_accepted_far": 5.47645125958379e-05,
+      "auroc": 0.831897
+     },
+     "cross": {
+      "taught_accepted": 0.95489,
+      "episodes_below_90": 0.1205,
+      "accuracy": 0.91326,
+      "accepted_and_correct": 0.87948,
+      "unknown_accepted": 0.6937899999999999,
+      "unknown_accepted_near": 0.86990938040886,
+      "unknown_accepted_far": 0.3899500571455784,
+      "auroc": 0.831897
+     },
+     "threshold": {
+      "same": 0.7613119781017303,
+      "cross": 0.4504037946462631
+     }
+    }
+   }
+  },
+  "dinov2_vitb14": {
+   "proto_k1": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94442,
+      "episodes_below_90": 0.185,
+      "accuracy": 0.8415600000000001,
+      "accepted_and_correct": 0.8070200000000001,
+      "unknown_accepted": 0.6109,
+      "unknown_accepted_near": 0.8033363117337132,
+      "unknown_accepted_far": 0.28014935516903355,
+      "auroc": 0.831528
+     },
+     "cross": {
+      "taught_accepted": 0.99919,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.8415600000000001,
+      "accepted_and_correct": 0.8412299999999999,
+      "unknown_accepted": 0.9722500000000001,
+      "unknown_accepted_near": 0.9967391844985807,
+      "unknown_accepted_far": 0.9295787128646724,
+      "auroc": 0.831528
+     },
+     "threshold": {
+      "same": 0.5608550608158112,
+      "cross": 0.3113272935152054
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.48007,
+      "episodes_below_90": 0.9055,
+      "accuracy": 0.8008500000000001,
+      "accepted_and_correct": 0.41691999999999996,
+      "unknown_accepted": 0.18625999999999998,
+      "unknown_accepted_near": 0.28265509548039924,
+      "unknown_accepted_far": 0.015408389349393106,
+      "auroc": 0.7700180000000001
+     },
+     "cross": {
+      "taught_accepted": 0.93862,
+      "episodes_below_90": 0.18,
+      "accuracy": 0.8008500000000001,
+      "accepted_and_correct": 0.7628900000000001,
+      "unknown_accepted": 0.71746,
+      "unknown_accepted_near": 0.875811685121612,
+      "unknown_accepted_far": 0.4395454668271843,
+      "auroc": 0.7700180000000001
+     },
+     "threshold": {
+      "same": 0.5608550608158112,
+      "cross": 0.3113272935152054
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.5106299999999999,
+      "episodes_below_90": 0.9265,
+      "accuracy": 0.8006800000000001,
+      "accepted_and_correct": 0.44323999999999997,
+      "unknown_accepted": 0.19440000000000002,
+      "unknown_accepted_near": 0.29489270905695353,
+      "unknown_accepted_far": 0.016130727196300966,
+      "auroc": 0.760721
+     },
+     "cross": {
+      "taught_accepted": 0.95282,
+      "episodes_below_90": 0.132,
+      "accuracy": 0.8006800000000001,
+      "accepted_and_correct": 0.77155,
+      "unknown_accepted": 0.74196,
+      "unknown_accepted_near": 0.8959903355498662,
+      "unknown_accepted_far": 0.46986996728621816,
+      "auroc": 0.760721
+     },
+     "threshold": {
+      "same": 0.5608550608158112,
+      "cross": 0.3113272935152054
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.48531,
+      "episodes_below_90": 0.897,
+      "accuracy": 0.79626,
+      "accepted_and_correct": 0.41511,
+      "unknown_accepted": 0.18401,
+      "unknown_accepted_near": 0.2824176684945655,
+      "unknown_accepted_far": 0.014451418173101022,
+      "auroc": 0.7669570000000001
+     },
+     "cross": {
+      "taught_accepted": 0.9415,
+      "episodes_below_90": 0.1765,
+      "accuracy": 0.79626,
+      "accepted_and_correct": 0.75918,
+      "unknown_accepted": 0.71837,
+      "unknown_accepted_near": 0.8727217214674133,
+      "unknown_accepted_far": 0.45035931047257904,
+      "auroc": 0.7669570000000001
+     },
+     "threshold": {
+      "same": 0.5608550608158112,
+      "cross": 0.3113272935152054
+     }
+    }
+   },
+   "proto_k3": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.93709,
+      "episodes_below_90": 0.1965,
+      "accuracy": 0.91445,
+      "accepted_and_correct": 0.8685499999999999,
+      "unknown_accepted": 0.48263,
+      "unknown_accepted_near": 0.686613774381434,
+      "unknown_accepted_far": 0.13662649489934267,
+      "auroc": 0.8795890000000001
+     },
+     "cross": {
+      "taught_accepted": 0.9996499999999999,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.91445,
+      "accepted_and_correct": 0.91432,
+      "unknown_accepted": 0.96153,
+      "unknown_accepted_near": 0.9981349896153151,
+      "unknown_accepted_far": 0.8993521908047911,
+      "auroc": 0.8795890000000001
+     },
+     "threshold": {
+      "same": 0.6684266030788422,
+      "cross": 0.3527587503194809
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.31486000000000003,
+      "episodes_below_90": 0.9535,
+      "accuracy": 0.86039,
+      "accepted_and_correct": 0.28914,
+      "unknown_accepted": 0.09986,
+      "unknown_accepted_near": 0.15495943286399516,
+      "unknown_accepted_far": 0.001586512913965937,
+      "auroc": 0.787836
+     },
+     "cross": {
+      "taught_accepted": 0.93562,
+      "episodes_below_90": 0.1765,
+      "accuracy": 0.86039,
+      "accepted_and_correct": 0.8141400000000001,
+      "unknown_accepted": 0.67879,
+      "unknown_accepted_near": 0.8603267899907601,
+      "unknown_accepted_far": 0.36004387716195974,
+      "auroc": 0.787836
+     },
+     "threshold": {
+      "same": 0.6684266030788422,
+      "cross": 0.3527587503194809
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.33999999999999997,
+      "episodes_below_90": 0.9795,
+      "accuracy": 0.85979,
+      "accepted_and_correct": 0.31362,
+      "unknown_accepted": 0.09834999999999999,
+      "unknown_accepted_near": 0.15310889873285696,
+      "unknown_accepted_far": 0.0009021876199353034,
+      "auroc": 0.7848489999999999
+     },
+     "cross": {
+      "taught_accepted": 0.95236,
+      "episodes_below_90": 0.11399999999999999,
+      "accuracy": 0.85979,
+      "accepted_and_correct": 0.82612,
+      "unknown_accepted": 0.70712,
+      "unknown_accepted_near": 0.8852296758247057,
+      "unknown_accepted_far": 0.39244284226108883,
+      "auroc": 0.7848489999999999
+     },
+     "threshold": {
+      "same": 0.6684266030788422,
+      "cross": 0.3527587503194809
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.40915,
+      "episodes_below_90": 0.938,
+      "accuracy": 0.87514,
+      "accepted_and_correct": 0.37746,
+      "unknown_accepted": 0.12575999999999998,
+      "unknown_accepted_near": 0.19743178355786334,
+      "unknown_accepted_far": 0.0024363957807514644,
+      "auroc": 0.801466
+     },
+     "cross": {
+      "taught_accepted": 0.96966,
+      "episodes_below_90": 0.085,
+      "accuracy": 0.87514,
+      "accepted_and_correct": 0.85416,
+      "unknown_accepted": 0.74474,
+      "unknown_accepted_near": 0.9219797424485336,
+      "unknown_accepted_far": 0.4389285501690557,
+      "auroc": 0.801466
+     },
+     "threshold": {
+      "same": 0.6684266030788422,
+      "cross": 0.3527587503194809
+     }
+    }
+   },
+   "proto_k5": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9436800000000001,
+      "episodes_below_90": 0.163,
+      "accuracy": 0.9367099999999999,
+      "accepted_and_correct": 0.8939900000000001,
+      "unknown_accepted": 0.47782,
+      "unknown_accepted_near": 0.6814151037774155,
+      "unknown_accepted_far": 0.13258037132642086,
+      "auroc": 0.888568
+     },
+     "cross": {
+      "taught_accepted": 0.99979,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.9367099999999999,
+      "accepted_and_correct": 0.9366099999999999,
+      "unknown_accepted": 0.95738,
+      "unknown_accepted_near": 0.9982520846696601,
+      "unknown_accepted_far": 0.8882905162037078,
+      "auroc": 0.888568
+     },
+     "threshold": {
+      "same": 0.6856030225753784,
+      "cross": 0.36143621802330017
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.29408999999999996,
+      "episodes_below_90": 0.964,
+      "accuracy": 0.87894,
+      "accepted_and_correct": 0.27441,
+      "unknown_accepted": 0.08996,
+      "unknown_accepted_near": 0.13969535197387029,
+      "unknown_accepted_far": 0.0012612394885451036,
+      "auroc": 0.7926695
+     },
+     "cross": {
+      "taught_accepted": 0.93723,
+      "episodes_below_90": 0.16649999999999998,
+      "accuracy": 0.87894,
+      "accepted_and_correct": 0.83151,
+      "unknown_accepted": 0.67346,
+      "unknown_accepted_near": 0.8605096770607856,
+      "unknown_accepted_far": 0.3450040529708276,
+      "auroc": 0.7926695
+     },
+     "threshold": {
+      "same": 0.6856030225753784,
+      "cross": 0.36143621802330017
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.31967,
+      "episodes_below_90": 0.98,
+      "accuracy": 0.875,
+      "accepted_and_correct": 0.29901,
+      "unknown_accepted": 0.08783,
+      "unknown_accepted_near": 0.13677802464228153,
+      "unknown_accepted_far": 0.0007382531937057952,
+      "auroc": 0.787582
+     },
+     "cross": {
+      "taught_accepted": 0.95158,
+      "episodes_below_90": 0.1125,
+      "accuracy": 0.875,
+      "accepted_and_correct": 0.8395999999999999,
+      "unknown_accepted": 0.7017899999999999,
+      "unknown_accepted_near": 0.8850177112708624,
+      "unknown_accepted_far": 0.37808432479850873,
+      "auroc": 0.787582
+     },
+     "threshold": {
+      "same": 0.6856030225753784,
+      "cross": 0.36143621802330017
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.41032,
+      "episodes_below_90": 0.94,
+      "accuracy": 0.89559,
+      "accepted_and_correct": 0.38639,
+      "unknown_accepted": 0.11814000000000001,
+      "unknown_accepted_near": 0.18572578425976885,
+      "unknown_accepted_far": 0.0018344028287061288,
+      "auroc": 0.8099535
+     },
+     "cross": {
+      "taught_accepted": 0.9723200000000001,
+      "episodes_below_90": 0.07450000000000001,
+      "accuracy": 0.89559,
+      "accepted_and_correct": 0.87607,
+      "unknown_accepted": 0.74752,
+      "unknown_accepted_near": 0.9274315343016439,
+      "unknown_accepted_far": 0.4370996833182532,
+      "auroc": 0.8099535
+     },
+     "threshold": {
+      "same": 0.6856030225753784,
+      "cross": 0.36143621802330017
+     }
+    }
+   },
+   "proto_k10": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9376500000000001,
+      "episodes_below_90": 0.198,
+      "accuracy": 0.95616,
+      "accepted_and_correct": 0.90524,
+      "unknown_accepted": 0.44730000000000003,
+      "unknown_accepted_near": 0.6430131513289211,
+      "unknown_accepted_far": 0.10791826807016539,
+      "auroc": 0.8966860000000001
+     },
+     "cross": {
+      "taught_accepted": 0.99973,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.95616,
+      "accepted_and_correct": 0.95602,
+      "unknown_accepted": 0.96119,
+      "unknown_accepted_near": 0.9981534090909091,
+      "unknown_accepted_far": 0.8971190422412001,
+      "auroc": 0.8966860000000001
+     },
+     "threshold": {
+      "same": 0.7083439826965332,
+      "cross": 0.36822254955768585
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.2576,
+      "episodes_below_90": 0.97,
+      "accuracy": 0.89153,
+      "accepted_and_correct": 0.24335,
+      "unknown_accepted": 0.07722,
+      "unknown_accepted_near": 0.12004699832967608,
+      "unknown_accepted_far": 0.0007250464590544869,
+      "auroc": 0.7961670000000001
+     },
+     "cross": {
+      "taught_accepted": 0.93668,
+      "episodes_below_90": 0.16949999999999998,
+      "accuracy": 0.89153,
+      "accepted_and_correct": 0.84279,
+      "unknown_accepted": 0.6682,
+      "unknown_accepted_near": 0.8584121104934651,
+      "unknown_accepted_far": 0.3341697414204612,
+      "auroc": 0.7961670000000001
+     },
+     "threshold": {
+      "same": 0.7083439826965332,
+      "cross": 0.36822254955768585
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.28356,
+      "episodes_below_90": 0.9884999999999999,
+      "accuracy": 0.88992,
+      "accepted_and_correct": 0.26921,
+      "unknown_accepted": 0.07375,
+      "unknown_accepted_near": 0.11493443877902434,
+      "unknown_accepted_far": 0.0004098360655737705,
+      "auroc": 0.7915135
+     },
+     "cross": {
+      "taught_accepted": 0.95215,
+      "episodes_below_90": 0.111,
+      "accuracy": 0.88992,
+      "accepted_and_correct": 0.85355,
+      "unknown_accepted": 0.69756,
+      "unknown_accepted_near": 0.8838714279810529,
+      "unknown_accepted_far": 0.3683794798691449,
+      "auroc": 0.7915135
+     },
+     "threshold": {
+      "same": 0.7083439826965332,
+      "cross": 0.36822254955768585
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.38102,
+      "episodes_below_90": 0.9615,
+      "accuracy": 0.9151,
+      "accepted_and_correct": 0.36454,
+      "unknown_accepted": 0.1018,
+      "unknown_accepted_near": 0.16048368667895,
+      "unknown_accepted_far": 0.0008486416019810467,
+      "auroc": 0.8172999999999999
+     },
+     "cross": {
+      "taught_accepted": 0.97394,
+      "episodes_below_90": 0.07,
+      "accuracy": 0.9151,
+      "accepted_and_correct": 0.89604,
+      "unknown_accepted": 0.74795,
+      "unknown_accepted_near": 0.9316406542876058,
+      "unknown_accepted_far": 0.431013143483023,
+      "auroc": 0.8172999999999999
+     },
+     "threshold": {
+      "same": 0.7083439826965332,
+      "cross": 0.36822254955768585
+     }
+    }
+   },
+   "nearest_k1": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94442,
+      "episodes_below_90": 0.185,
+      "accuracy": 0.8415600000000001,
+      "accepted_and_correct": 0.8070200000000001,
+      "unknown_accepted": 0.6109,
+      "unknown_accepted_near": 0.8033363117337132,
+      "unknown_accepted_far": 0.28014935516903355,
+      "auroc": 0.831528
+     },
+     "cross": {
+      "taught_accepted": 0.99919,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.8415600000000001,
+      "accepted_and_correct": 0.8412299999999999,
+      "unknown_accepted": 0.9722500000000001,
+      "unknown_accepted_near": 0.9967391844985807,
+      "unknown_accepted_far": 0.9295787128646724,
+      "auroc": 0.831528
+     },
+     "threshold": {
+      "same": 0.560854971408844,
+      "cross": 0.3113272786140442
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.48007,
+      "episodes_below_90": 0.9055,
+      "accuracy": 0.8008500000000001,
+      "accepted_and_correct": 0.41691999999999996,
+      "unknown_accepted": 0.18625999999999998,
+      "unknown_accepted_near": 0.28265509548039924,
+      "unknown_accepted_far": 0.015408389349393106,
+      "auroc": 0.7700180000000001
+     },
+     "cross": {
+      "taught_accepted": 0.93862,
+      "episodes_below_90": 0.18,
+      "accuracy": 0.8008500000000001,
+      "accepted_and_correct": 0.7628900000000001,
+      "unknown_accepted": 0.71747,
+      "unknown_accepted_near": 0.8758276340849295,
+      "unknown_accepted_far": 0.4395454668271843,
+      "auroc": 0.7700180000000001
+     },
+     "threshold": {
+      "same": 0.560854971408844,
+      "cross": 0.3113272786140442
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.5106299999999999,
+      "episodes_below_90": 0.9265,
+      "accuracy": 0.8006800000000001,
+      "accepted_and_correct": 0.44323999999999997,
+      "unknown_accepted": 0.19440000000000002,
+      "unknown_accepted_near": 0.29489270905695353,
+      "unknown_accepted_far": 0.016130727196300966,
+      "auroc": 0.760721
+     },
+     "cross": {
+      "taught_accepted": 0.95282,
+      "episodes_below_90": 0.132,
+      "accuracy": 0.8006800000000001,
+      "accepted_and_correct": 0.77155,
+      "unknown_accepted": 0.74196,
+      "unknown_accepted_near": 0.8959903355498662,
+      "unknown_accepted_far": 0.46986996728621816,
+      "auroc": 0.760721
+     },
+     "threshold": {
+      "same": 0.560854971408844,
+      "cross": 0.3113272786140442
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.48531,
+      "episodes_below_90": 0.897,
+      "accuracy": 0.79626,
+      "accepted_and_correct": 0.41511,
+      "unknown_accepted": 0.18401,
+      "unknown_accepted_near": 0.2824176684945655,
+      "unknown_accepted_far": 0.014451418173101022,
+      "auroc": 0.7669570000000001
+     },
+     "cross": {
+      "taught_accepted": 0.9415,
+      "episodes_below_90": 0.1765,
+      "accuracy": 0.79626,
+      "accepted_and_correct": 0.75918,
+      "unknown_accepted": 0.71837,
+      "unknown_accepted_near": 0.8727217214674133,
+      "unknown_accepted_far": 0.45035931047257904,
+      "auroc": 0.7669570000000001
+     },
+     "threshold": {
+      "same": 0.560854971408844,
+      "cross": 0.3113272786140442
+     }
+    }
+   },
+   "nearest_k3": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94021,
+      "episodes_below_90": 0.183,
+      "accuracy": 0.91659,
+      "accepted_and_correct": 0.8729199999999999,
+      "unknown_accepted": 0.4798,
+      "unknown_accepted_near": 0.6806606409156584,
+      "unknown_accepted_far": 0.13909693586542868,
+      "auroc": 0.8842180000000001
+     },
+     "cross": {
+      "taught_accepted": 0.99975,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.91659,
+      "accepted_and_correct": 0.9165099999999999,
+      "unknown_accepted": 0.9574,
+      "unknown_accepted_near": 0.9976923706429475,
+      "unknown_accepted_far": 0.888962757253593,
+      "auroc": 0.8842180000000001
+     },
+     "threshold": {
+      "same": 0.673161119222641,
+      "cross": 0.3641928881406784
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.32783,
+      "episodes_below_90": 0.9625,
+      "accuracy": 0.8673599999999999,
+      "accepted_and_correct": 0.30315000000000003,
+      "unknown_accepted": 0.10075,
+      "unknown_accepted_near": 0.15657653070845354,
+      "unknown_accepted_far": 0.0013475977891794686,
+      "auroc": 0.790244
+     },
+     "cross": {
+      "taught_accepted": 0.9365399999999999,
+      "episodes_below_90": 0.181,
+      "accuracy": 0.8673599999999999,
+      "accepted_and_correct": 0.82219,
+      "unknown_accepted": 0.67462,
+      "unknown_accepted_near": 0.8572724295322796,
+      "unknown_accepted_far": 0.3538516132324994,
+      "auroc": 0.790244
+     },
+     "threshold": {
+      "same": 0.673161119222641,
+      "cross": 0.3641928881406784
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.3524,
+      "episodes_below_90": 0.982,
+      "accuracy": 0.86676,
+      "accepted_and_correct": 0.32696000000000003,
+      "unknown_accepted": 0.10197,
+      "unknown_accepted_near": 0.15866343862355872,
+      "unknown_accepted_far": 0.0011552168430286748,
+      "auroc": 0.783502
+     },
+     "cross": {
+      "taught_accepted": 0.9576199999999999,
+      "episodes_below_90": 0.105,
+      "accuracy": 0.86676,
+      "accepted_and_correct": 0.83691,
+      "unknown_accepted": 0.70332,
+      "unknown_accepted_near": 0.8864137136402368,
+      "unknown_accepted_far": 0.3798747190087176,
+      "auroc": 0.783502
+     },
+     "threshold": {
+      "same": 0.673161119222641,
+      "cross": 0.3641928881406784
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.38991,
+      "episodes_below_90": 0.96,
+      "accuracy": 0.8628199999999999,
+      "accepted_and_correct": 0.35814,
+      "unknown_accepted": 0.11799000000000001,
+      "unknown_accepted_near": 0.18493303980920933,
+      "unknown_accepted_far": 0.002790281680080004,
+      "auroc": 0.792311
+     },
+     "cross": {
+      "taught_accepted": 0.96279,
+      "episodes_below_90": 0.10049999999999999,
+      "accuracy": 0.8628199999999999,
+      "accepted_and_correct": 0.83769,
+      "unknown_accepted": 0.73028,
+      "unknown_accepted_near": 0.907520359248004,
+      "unknown_accepted_far": 0.4244762548216582,
+      "auroc": 0.792311
+     },
+     "threshold": {
+      "same": 0.673161119222641,
+      "cross": 0.3641928881406784
+     }
+    }
+   },
+   "nearest_k5": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9453499999999999,
+      "episodes_below_90": 0.16,
+      "accuracy": 0.9428300000000001,
+      "accepted_and_correct": 0.89992,
+      "unknown_accepted": 0.44475,
+      "unknown_accepted_near": 0.6363676463814218,
+      "unknown_accepted_far": 0.11974210906796248,
+      "auroc": 0.902854
+     },
+     "cross": {
+      "taught_accepted": 0.9998199999999999,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.9428300000000001,
+      "accepted_and_correct": 0.94276,
+      "unknown_accepted": 0.9524699999999999,
+      "unknown_accepted_near": 0.9980919436063197,
+      "unknown_accepted_far": 0.8753649525368117,
+      "auroc": 0.902854
+     },
+     "threshold": {
+      "same": 0.7070676684379578,
+      "cross": 0.3800576478242874
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.27803,
+      "episodes_below_90": 0.9724999999999999,
+      "accuracy": 0.8873599999999999,
+      "accepted_and_correct": 0.26122,
+      "unknown_accepted": 0.07912,
+      "unknown_accepted_near": 0.12318735615414618,
+      "unknown_accepted_far": 0.0006178078531563636,
+      "auroc": 0.7959020000000001
+     },
+     "cross": {
+      "taught_accepted": 0.93849,
+      "episodes_below_90": 0.16899999999999998,
+      "accuracy": 0.8873599999999999,
+      "accepted_and_correct": 0.8409800000000001,
+      "unknown_accepted": 0.66989,
+      "unknown_accepted_near": 0.8559297044727563,
+      "unknown_accepted_far": 0.3432336402583093,
+      "auroc": 0.7959020000000001
+     },
+     "threshold": {
+      "same": 0.7070676684379578,
+      "cross": 0.3800576478242874
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.29924,
+      "episodes_below_90": 0.9915,
+      "accuracy": 0.88618,
+      "accepted_and_correct": 0.28249,
+      "unknown_accepted": 0.07722,
+      "unknown_accepted_near": 0.12037891296091122,
+      "unknown_accepted_far": 0.00046722225268198183,
+      "auroc": 0.788878
+     },
+     "cross": {
+      "taught_accepted": 0.9586600000000001,
+      "episodes_below_90": 0.1015,
+      "accuracy": 0.88618,
+      "accepted_and_correct": 0.8558399999999999,
+      "unknown_accepted": 0.69769,
+      "unknown_accepted_near": 0.8857767769816451,
+      "unknown_accepted_far": 0.3654107498583621,
+      "auroc": 0.788878
+     },
+     "threshold": {
+      "same": 0.7070676684379578,
+      "cross": 0.3800576478242874
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.35163,
+      "episodes_below_90": 0.9744999999999999,
+      "accuracy": 0.88515,
+      "accepted_and_correct": 0.3287,
+      "unknown_accepted": 0.09601,
+      "unknown_accepted_near": 0.15100477176106497,
+      "unknown_accepted_far": 0.0013676544121148625,
+      "auroc": 0.7994129999999999
+     },
+     "cross": {
+      "taught_accepted": 0.96434,
+      "episodes_below_90": 0.0985,
+      "accuracy": 0.88515,
+      "accepted_and_correct": 0.85979,
+      "unknown_accepted": 0.72864,
+      "unknown_accepted_near": 0.907880514544599,
+      "unknown_accepted_far": 0.4193961914853088,
+      "auroc": 0.7994129999999999
+     },
+     "threshold": {
+      "same": 0.7070676684379578,
+      "cross": 0.3800576478242874
+     }
+    }
+   },
+   "nearest_k10": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.93842,
+      "episodes_below_90": 0.19499999999999998,
+      "accuracy": 0.96797,
+      "accepted_and_correct": 0.91446,
+      "unknown_accepted": 0.36471,
+      "unknown_accepted_near": 0.5328668321252232,
+      "unknown_accepted_far": 0.07309536059065497,
+      "auroc": 0.9240435
+     },
+     "cross": {
+      "taught_accepted": 0.99989,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.96797,
+      "accepted_and_correct": 0.96791,
+      "unknown_accepted": 0.95468,
+      "unknown_accepted_near": 0.9978693927933606,
+      "unknown_accepted_far": 0.8798090804358685,
+      "auroc": 0.9240435
+     },
+     "threshold": {
+      "same": 0.756669670343399,
+      "cross": 0.3989863693714142
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.1971,
+      "episodes_below_90": 0.9844999999999999,
+      "accuracy": 0.90578,
+      "accepted_and_correct": 0.18828999999999999,
+      "unknown_accepted": 0.049460000000000004,
+      "unknown_accepted_near": 0.07708795451319933,
+      "unknown_accepted_far": 5.361930294906166e-05,
+      "auroc": 0.7984749999999999
+     },
+     "cross": {
+      "taught_accepted": 0.9395899999999999,
+      "episodes_below_90": 0.164,
+      "accuracy": 0.90578,
+      "accepted_and_correct": 0.85865,
+      "unknown_accepted": 0.66301,
+      "unknown_accepted_near": 0.8522440300559058,
+      "unknown_accepted_far": 0.3306927878134672,
+      "auroc": 0.7984749999999999
+     },
+     "threshold": {
+      "same": 0.756669670343399,
+      "cross": 0.3989863693714142
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.20956000000000002,
+      "episodes_below_90": 0.997,
+      "accuracy": 0.90357,
+      "accepted_and_correct": 0.20043,
+      "unknown_accepted": 0.04822,
+      "unknown_accepted_near": 0.07526702692703546,
+      "unknown_accepted_far": 2.73224043715847e-05,
+      "auroc": 0.794219
+     },
+     "cross": {
+      "taught_accepted": 0.96159,
+      "episodes_below_90": 0.089,
+      "accuracy": 0.90357,
+      "accepted_and_correct": 0.87446,
+      "unknown_accepted": 0.69279,
+      "unknown_accepted_near": 0.8830108471694438,
+      "unknown_accepted_far": 0.35669663907012444,
+      "auroc": 0.794219
+     },
+     "threshold": {
+      "same": 0.756669670343399,
+      "cross": 0.3989863693714142
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.26785000000000003,
+      "episodes_below_90": 0.9864999999999999,
+      "accuracy": 0.90805,
+      "accepted_and_correct": 0.25589,
+      "unknown_accepted": 0.06266000000000001,
+      "unknown_accepted_near": 0.09907831032199915,
+      "unknown_accepted_far": 2.738225629791895e-05,
+      "auroc": 0.808244
+     },
+     "cross": {
+      "taught_accepted": 0.96539,
+      "episodes_below_90": 0.0895,
+      "accuracy": 0.90805,
+      "accepted_and_correct": 0.88202,
+      "unknown_accepted": 0.7265,
+      "unknown_accepted_near": 0.9073447731967808,
+      "unknown_accepted_far": 0.4145065538835183,
+      "auroc": 0.808244
+     },
+     "threshold": {
+      "same": 0.756669670343399,
+      "cross": 0.3989863693714142
+     }
+    }
+   }
+  },
+  "clip_vitb16": {
+   "proto_k1": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9493,
+      "episodes_below_90": 0.14200000000000002,
+      "accuracy": 0.84047,
+      "accepted_and_correct": 0.8106599999999999,
+      "unknown_accepted": 0.59963,
+      "unknown_accepted_near": 0.7856010723820374,
+      "unknown_accepted_far": 0.2780668797275153,
+      "auroc": 0.8361255000000001
+     },
+     "cross": {
+      "taught_accepted": 0.9984299999999999,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.84047,
+      "accepted_and_correct": 0.83973,
+      "unknown_accepted": 0.95676,
+      "unknown_accepted_near": 0.9880805956327058,
+      "unknown_accepted_far": 0.903537733270654,
+      "auroc": 0.8361255000000001
+     },
+     "threshold": {
+      "same": 0.8483084142208099,
+      "cross": 0.7763785719871521
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.59243,
+      "episodes_below_90": 0.9095,
+      "accuracy": 0.7741,
+      "accepted_and_correct": 0.50059,
+      "unknown_accepted": 0.23242000000000002,
+      "unknown_accepted_near": 0.33677483080899057,
+      "unknown_accepted_far": 0.04966087141874994,
+      "auroc": 0.7703325000000001
+     },
+     "cross": {
+      "taught_accepted": 0.94847,
+      "episodes_below_90": 0.17149999999999999,
+      "accuracy": 0.7741,
+      "accepted_and_correct": 0.74583,
+      "unknown_accepted": 0.755,
+      "unknown_accepted_near": 0.8701933724961268,
+      "unknown_accepted_far": 0.5526164328452756,
+      "auroc": 0.7703325000000001
+     },
+     "threshold": {
+      "same": 0.8483084142208099,
+      "cross": 0.7763785719871521
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.65811,
+      "episodes_below_90": 0.8895,
+      "accuracy": 0.78382,
+      "accepted_and_correct": 0.5564899999999999,
+      "unknown_accepted": 0.26693,
+      "unknown_accepted_near": 0.38118803269107016,
+      "unknown_accepted_far": 0.0654854067291701,
+      "auroc": 0.7859520000000001
+     },
+     "cross": {
+      "taught_accepted": 0.97183,
+      "episodes_below_90": 0.0655,
+      "accuracy": 0.78382,
+      "accepted_and_correct": 0.76865,
+      "unknown_accepted": 0.80372,
+      "unknown_accepted_near": 0.9095700588998152,
+      "unknown_accepted_far": 0.6165638649779777,
+      "auroc": 0.7859520000000001
+     },
+     "threshold": {
+      "same": 0.8483084142208099,
+      "cross": 0.7763785719871521
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.5974900000000001,
+      "episodes_below_90": 0.9059999999999999,
+      "accuracy": 0.773,
+      "accepted_and_correct": 0.50332,
+      "unknown_accepted": 0.23524,
+      "unknown_accepted_near": 0.3428244138482005,
+      "unknown_accepted_far": 0.047955825787541,
+      "auroc": 0.77254
+     },
+     "cross": {
+      "taught_accepted": 0.9504999999999999,
+      "episodes_below_90": 0.1685,
+      "accuracy": 0.773,
+      "accepted_and_correct": 0.74531,
+      "unknown_accepted": 0.7583500000000001,
+      "unknown_accepted_near": 0.8725057359725985,
+      "unknown_accepted_far": 0.5605115338934109,
+      "auroc": 0.77254
+     },
+     "threshold": {
+      "same": 0.8483084142208099,
+      "cross": 0.7763785719871521
+     }
+    }
+   },
+   "proto_k3": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.948,
+      "episodes_below_90": 0.11699999999999999,
+      "accuracy": 0.91883,
+      "accepted_and_correct": 0.8821300000000001,
+      "unknown_accepted": 0.46214,
+      "unknown_accepted_near": 0.672760379040997,
+      "unknown_accepted_far": 0.10411278483734934,
+      "auroc": 0.896156
+     },
+     "cross": {
+      "taught_accepted": 0.99956,
+      "episodes_below_90": 0.0005,
+      "accuracy": 0.91883,
+      "accepted_and_correct": 0.9185300000000001,
+      "unknown_accepted": 0.93535,
+      "unknown_accepted_near": 0.9848187477424599,
+      "unknown_accepted_far": 0.8515855400338486,
+      "auroc": 0.896156
+     },
+     "threshold": {
+      "same": 0.8898082971572876,
+      "cross": 0.8077372908592224
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.41177,
+      "episodes_below_90": 0.97,
+      "accuracy": 0.85547,
+      "accepted_and_correct": 0.38086,
+      "unknown_accepted": 0.10075,
+      "unknown_accepted_near": 0.1527234814989048,
+      "unknown_accepted_far": 0.009700815697906566,
+      "auroc": 0.8032835
+     },
+     "cross": {
+      "taught_accepted": 0.9444600000000001,
+      "episodes_below_90": 0.175,
+      "accuracy": 0.85547,
+      "accepted_and_correct": 0.81802,
+      "unknown_accepted": 0.68171,
+      "unknown_accepted_near": 0.8400283994763738,
+      "unknown_accepted_far": 0.4037666509551501,
+      "auroc": 0.8032835
+     },
+     "threshold": {
+      "same": 0.8898082971572876,
+      "cross": 0.8077372908592224
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.48308,
+      "episodes_below_90": 0.9755,
+      "accuracy": 0.85829,
+      "accepted_and_correct": 0.44588,
+      "unknown_accepted": 0.12165,
+      "unknown_accepted_near": 0.1830526556082739,
+      "unknown_accepted_far": 0.013378748834914196,
+      "auroc": 0.814752
+     },
+     "cross": {
+      "taught_accepted": 0.9759800000000001,
+      "episodes_below_90": 0.0425,
+      "accuracy": 0.85829,
+      "accepted_and_correct": 0.84317,
+      "unknown_accepted": 0.74073,
+      "unknown_accepted_near": 0.890686321585513,
+      "unknown_accepted_far": 0.475752508361204,
+      "auroc": 0.814752
+     },
+     "threshold": {
+      "same": 0.8898082971572876,
+      "cross": 0.8077372908592224
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.5613,
+      "episodes_below_90": 0.9375,
+      "accuracy": 0.8724799999999999,
+      "accepted_and_correct": 0.51825,
+      "unknown_accepted": 0.16044999999999998,
+      "unknown_accepted_near": 0.24567710950523639,
+      "unknown_accepted_far": 0.013331200295252154,
+      "auroc": 0.824865
+     },
+     "cross": {
+      "taught_accepted": 0.97611,
+      "episodes_below_90": 0.057999999999999996,
+      "accuracy": 0.8724799999999999,
+      "accepted_and_correct": 0.85666,
+      "unknown_accepted": 0.76291,
+      "unknown_accepted_near": 0.9037335989407608,
+      "unknown_accepted_far": 0.520021727225106,
+      "auroc": 0.824865
+     },
+     "threshold": {
+      "same": 0.8898082971572876,
+      "cross": 0.8077372908592224
+     }
+    }
+   },
+   "proto_k5": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94916,
+      "episodes_below_90": 0.112,
+      "accuracy": 0.9382,
+      "accepted_and_correct": 0.90148,
+      "unknown_accepted": 0.43232000000000004,
+      "unknown_accepted_near": 0.6410626858893438,
+      "unknown_accepted_far": 0.07935903170126073,
+      "auroc": 0.903864
+     },
+     "cross": {
+      "taught_accepted": 0.9995799999999999,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.9382,
+      "accepted_and_correct": 0.9379,
+      "unknown_accepted": 0.9257200000000001,
+      "unknown_accepted_near": 0.9835460295345028,
+      "unknown_accepted_far": 0.827221844681794,
+      "auroc": 0.903864
+     },
+     "threshold": {
+      "same": 0.8987853825092316,
+      "cross": 0.8141061365604401
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.36575,
+      "episodes_below_90": 0.9804999999999999,
+      "accuracy": 0.8737600000000001,
+      "accepted_and_correct": 0.34382999999999997,
+      "unknown_accepted": 0.07704,
+      "unknown_accepted_near": 0.11739554520742089,
+      "unknown_accepted_far": 0.006310940919694136,
+      "auroc": 0.809536
+     },
+     "cross": {
+      "taught_accepted": 0.9449799999999999,
+      "episodes_below_90": 0.16999999999999998,
+      "accuracy": 0.8737600000000001,
+      "accepted_and_correct": 0.83563,
+      "unknown_accepted": 0.66708,
+      "unknown_accepted_near": 0.8353132229510247,
+      "unknown_accepted_far": 0.3718264187649547,
+      "auroc": 0.809536
+     },
+     "threshold": {
+      "same": 0.8987853825092316,
+      "cross": 0.8141061365604401
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.43157999999999996,
+      "episodes_below_90": 0.9884999999999999,
+      "accuracy": 0.87861,
+      "accepted_and_correct": 0.40562,
+      "unknown_accepted": 0.09597,
+      "unknown_accepted_near": 0.14557759406160767,
+      "unknown_accepted_far": 0.00850823327302301,
+      "auroc": 0.8232455000000001
+     },
+     "cross": {
+      "taught_accepted": 0.97712,
+      "episodes_below_90": 0.033,
+      "accuracy": 0.87861,
+      "accepted_and_correct": 0.86361,
+      "unknown_accepted": 0.7247,
+      "unknown_accepted_near": 0.8852140013499925,
+      "unknown_accepted_far": 0.4410921651406327,
+      "auroc": 0.8232455000000001
+     },
+     "threshold": {
+      "same": 0.8987853825092316,
+      "cross": 0.8141061365604401
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.53701,
+      "episodes_below_90": 0.9495,
+      "accuracy": 0.89114,
+      "accepted_and_correct": 0.50483,
+      "unknown_accepted": 0.1362,
+      "unknown_accepted_near": 0.2096722081309373,
+      "unknown_accepted_far": 0.009362023191580552,
+      "auroc": 0.8334679999999999
+     },
+     "cross": {
+      "taught_accepted": 0.9781500000000001,
+      "episodes_below_90": 0.049,
+      "accuracy": 0.89114,
+      "accepted_and_correct": 0.87583,
+      "unknown_accepted": 0.7540899999999999,
+      "unknown_accepted_near": 0.904031370390754,
+      "unknown_accepted_far": 0.49548032049145196,
+      "auroc": 0.8334679999999999
+     },
+     "threshold": {
+      "same": 0.8987853825092316,
+      "cross": 0.8141061365604401
+     }
+    }
+   },
+   "proto_k10": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94756,
+      "episodes_below_90": 0.11349999999999999,
+      "accuracy": 0.95377,
+      "accepted_and_correct": 0.91354,
+      "unknown_accepted": 0.41029000000000004,
+      "unknown_accepted_near": 0.6106185257077552,
+      "unknown_accepted_far": 0.06303095787830768,
+      "auroc": 0.915394
+     },
+     "cross": {
+      "taught_accepted": 0.99974,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.95377,
+      "accepted_and_correct": 0.95354,
+      "unknown_accepted": 0.92486,
+      "unknown_accepted_near": 0.9829434482311294,
+      "unknown_accepted_far": 0.8241075760726415,
+      "auroc": 0.915394
+     },
+     "threshold": {
+      "same": 0.9060797095298767,
+      "cross": 0.818918764591217
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.32436,
+      "episodes_below_90": 0.9884999999999999,
+      "accuracy": 0.88961,
+      "accepted_and_correct": 0.30794,
+      "unknown_accepted": 0.0612,
+      "unknown_accepted_near": 0.09403514726738779,
+      "unknown_accepted_far": 0.0036484843390205022,
+      "auroc": 0.8159139999999998
+     },
+     "cross": {
+      "taught_accepted": 0.94435,
+      "episodes_below_90": 0.178,
+      "accuracy": 0.88961,
+      "accepted_and_correct": 0.8497,
+      "unknown_accepted": 0.6564099999999999,
+      "unknown_accepted_near": 0.8325346991680139,
+      "unknown_accepted_far": 0.34734536415192335,
+      "auroc": 0.8159139999999998
+     },
+     "threshold": {
+      "same": 0.9060797095298767,
+      "cross": 0.818918764591217
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.38611,
+      "episodes_below_90": 0.992,
+      "accuracy": 0.89322,
+      "accepted_and_correct": 0.36712,
+      "unknown_accepted": 0.0764,
+      "unknown_accepted_near": 0.1164015715801012,
+      "unknown_accepted_far": 0.005879799696620795,
+      "auroc": 0.8290865000000001
+     },
+     "cross": {
+      "taught_accepted": 0.97774,
+      "episodes_below_90": 0.027999999999999997,
+      "accuracy": 0.89322,
+      "accepted_and_correct": 0.87843,
+      "unknown_accepted": 0.7133400000000001,
+      "unknown_accepted_near": 0.8823420892608693,
+      "unknown_accepted_far": 0.4147463311219548,
+      "auroc": 0.8290865000000001
+     },
+     "threshold": {
+      "same": 0.9060797095298767,
+      "cross": 0.818918764591217
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.50614,
+      "episodes_below_90": 0.957,
+      "accuracy": 0.90942,
+      "accepted_and_correct": 0.48308,
+      "unknown_accepted": 0.11499,
+      "unknown_accepted_near": 0.17792642754021998,
+      "unknown_accepted_far": 0.006351641744844993,
+      "auroc": 0.8410270000000001
+     },
+     "cross": {
+      "taught_accepted": 0.97844,
+      "episodes_below_90": 0.0445,
+      "accuracy": 0.90942,
+      "accepted_and_correct": 0.89368,
+      "unknown_accepted": 0.7449699999999999,
+      "unknown_accepted_near": 0.9026860149314446,
+      "unknown_accepted_far": 0.4729460331444354,
+      "auroc": 0.8410270000000001
+     },
+     "threshold": {
+      "same": 0.9060797095298767,
+      "cross": 0.818918764591217
+     }
+    }
+   },
+   "nearest_k1": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9493,
+      "episodes_below_90": 0.14200000000000002,
+      "accuracy": 0.84047,
+      "accepted_and_correct": 0.8106599999999999,
+      "unknown_accepted": 0.59963,
+      "unknown_accepted_near": 0.7856010723820374,
+      "unknown_accepted_far": 0.2780668797275153,
+      "auroc": 0.836125
+     },
+     "cross": {
+      "taught_accepted": 0.9984299999999999,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.84047,
+      "accepted_and_correct": 0.83973,
+      "unknown_accepted": 0.95676,
+      "unknown_accepted_near": 0.9880805956327058,
+      "unknown_accepted_far": 0.903537733270654,
+      "auroc": 0.836125
+     },
+     "threshold": {
+      "same": 0.8483082354068756,
+      "cross": 0.7763784229755402
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.59244,
+      "episodes_below_90": 0.9095,
+      "accuracy": 0.7741,
+      "accepted_and_correct": 0.5006,
+      "unknown_accepted": 0.23242000000000002,
+      "unknown_accepted_near": 0.33677483080899057,
+      "unknown_accepted_far": 0.04966087141874994,
+      "auroc": 0.7703329999999999
+     },
+     "cross": {
+      "taught_accepted": 0.94847,
+      "episodes_below_90": 0.17149999999999999,
+      "accuracy": 0.7741,
+      "accepted_and_correct": 0.74583,
+      "unknown_accepted": 0.755,
+      "unknown_accepted_near": 0.8701933724961268,
+      "unknown_accepted_far": 0.5526164328452756,
+      "auroc": 0.7703329999999999
+     },
+     "threshold": {
+      "same": 0.8483082354068756,
+      "cross": 0.7763784229755402
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.65811,
+      "episodes_below_90": 0.8895,
+      "accuracy": 0.78382,
+      "accepted_and_correct": 0.5564899999999999,
+      "unknown_accepted": 0.26693,
+      "unknown_accepted_near": 0.38118803269107016,
+      "unknown_accepted_far": 0.0654854067291701,
+      "auroc": 0.7859515
+     },
+     "cross": {
+      "taught_accepted": 0.97183,
+      "episodes_below_90": 0.0655,
+      "accuracy": 0.78382,
+      "accepted_and_correct": 0.76865,
+      "unknown_accepted": 0.80372,
+      "unknown_accepted_near": 0.9095700588998152,
+      "unknown_accepted_far": 0.6165638649779777,
+      "auroc": 0.7859515
+     },
+     "threshold": {
+      "same": 0.8483082354068756,
+      "cross": 0.7763784229755402
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.5975,
+      "episodes_below_90": 0.9059999999999999,
+      "accuracy": 0.773,
+      "accepted_and_correct": 0.50333,
+      "unknown_accepted": 0.23524,
+      "unknown_accepted_near": 0.3428244138482005,
+      "unknown_accepted_far": 0.047955825787541,
+      "auroc": 0.77254
+     },
+     "cross": {
+      "taught_accepted": 0.9504999999999999,
+      "episodes_below_90": 0.1685,
+      "accuracy": 0.773,
+      "accepted_and_correct": 0.74531,
+      "unknown_accepted": 0.7583500000000001,
+      "unknown_accepted_near": 0.8725057359725985,
+      "unknown_accepted_far": 0.5605115338934109,
+      "auroc": 0.77254
+     },
+     "threshold": {
+      "same": 0.8483082354068756,
+      "cross": 0.7763784229755402
+     }
+    }
+   },
+   "nearest_k3": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9497599999999999,
+      "episodes_below_90": 0.111,
+      "accuracy": 0.91774,
+      "accepted_and_correct": 0.88175,
+      "unknown_accepted": 0.45865,
+      "unknown_accepted_near": 0.6628998668051291,
+      "unknown_accepted_far": 0.11142090240960476,
+      "auroc": 0.9010529999999999
+     },
+     "cross": {
+      "taught_accepted": 0.99959,
+      "episodes_below_90": 0.0005,
+      "accuracy": 0.91774,
+      "accepted_and_correct": 0.9174599999999999,
+      "unknown_accepted": 0.93187,
+      "unknown_accepted_near": 0.9845038208867618,
+      "unknown_accepted_far": 0.8427013497339804,
+      "auroc": 0.9010529999999999
+     },
+     "threshold": {
+      "same": 0.8862480223178864,
+      "cross": 0.8061014413833618
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.42459,
+      "episodes_below_90": 0.9715,
+      "accuracy": 0.84778,
+      "accepted_and_correct": 0.3908,
+      "unknown_accepted": 0.10294,
+      "unknown_accepted_near": 0.15536129314631264,
+      "unknown_accepted_far": 0.011317695871073497,
+      "auroc": 0.804604
+     },
+     "cross": {
+      "taught_accepted": 0.94425,
+      "episodes_below_90": 0.173,
+      "accuracy": 0.84778,
+      "accepted_and_correct": 0.81165,
+      "unknown_accepted": 0.67726,
+      "unknown_accepted_near": 0.8394079580066872,
+      "unknown_accepted_far": 0.3927716466169703,
+      "auroc": 0.804604
+     },
+     "threshold": {
+      "same": 0.8862480223178864,
+      "cross": 0.8061014413833618
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.49271,
+      "episodes_below_90": 0.9775,
+      "accuracy": 0.85398,
+      "accepted_and_correct": 0.45303000000000004,
+      "unknown_accepted": 0.1231,
+      "unknown_accepted_near": 0.18491485798512647,
+      "unknown_accepted_far": 0.014285870935906574,
+      "auroc": 0.8187654999999999
+     },
+     "cross": {
+      "taught_accepted": 0.97621,
+      "episodes_below_90": 0.0415,
+      "accuracy": 0.85398,
+      "accepted_and_correct": 0.83926,
+      "unknown_accepted": 0.7314700000000001,
+      "unknown_accepted_near": 0.8866759191657598,
+      "unknown_accepted_far": 0.4573176526490853,
+      "auroc": 0.8187654999999999
+     },
+     "threshold": {
+      "same": 0.8862480223178864,
+      "cross": 0.8061014413833618
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.4878,
+      "episodes_below_90": 0.9775,
+      "accuracy": 0.84848,
+      "accepted_and_correct": 0.44255,
+      "unknown_accepted": 0.12535,
+      "unknown_accepted_near": 0.19119086645449979,
+      "unknown_accepted_far": 0.011661507690842421,
+      "auroc": 0.8187770000000001
+     },
+     "cross": {
+      "taught_accepted": 0.96663,
+      "episodes_below_90": 0.0875,
+      "accuracy": 0.84848,
+      "accepted_and_correct": 0.8262,
+      "unknown_accepted": 0.71955,
+      "unknown_accepted_near": 0.8755530895806912,
+      "unknown_accepted_far": 0.45043002047716557,
+      "auroc": 0.8187770000000001
+     },
+     "threshold": {
+      "same": 0.8862480223178864,
+      "cross": 0.8061014413833618
+     }
+    }
+   },
+   "nearest_k5": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.94971,
+      "episodes_below_90": 0.10450000000000001,
+      "accuracy": 0.94255,
+      "accepted_and_correct": 0.90489,
+      "unknown_accepted": 0.39710999999999996,
+      "unknown_accepted_near": 0.5888542438827605,
+      "unknown_accepted_far": 0.07301747935133161,
+      "auroc": 0.9145920000000001
+     },
+     "cross": {
+      "taught_accepted": 0.9997400000000001,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.94255,
+      "accepted_and_correct": 0.94233,
+      "unknown_accepted": 0.91935,
+      "unknown_accepted_near": 0.9832556378359655,
+      "unknown_accepted_far": 0.8105833779736364,
+      "auroc": 0.9145920000000001
+     },
+     "threshold": {
+      "same": 0.9000043570995331,
+      "cross": 0.815523773431778
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.34052,
+      "episodes_below_90": 0.984,
+      "accuracy": 0.86799,
+      "accepted_and_correct": 0.31951,
+      "unknown_accepted": 0.06495,
+      "unknown_accepted_near": 0.09855757655155029,
+      "unknown_accepted_far": 0.006181636139290099,
+      "auroc": 0.8136255
+     },
+     "cross": {
+      "taught_accepted": 0.94389,
+      "episodes_below_90": 0.181,
+      "accuracy": 0.86799,
+      "accepted_and_correct": 0.82986,
+      "unknown_accepted": 0.65936,
+      "unknown_accepted_near": 0.8324582146093298,
+      "unknown_accepted_far": 0.355705607210085,
+      "auroc": 0.8136255
+     },
+     "threshold": {
+      "same": 0.9000043570995331,
+      "cross": 0.815523773431778
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.40168,
+      "episodes_below_90": 0.99,
+      "accuracy": 0.87601,
+      "accepted_and_correct": 0.37766,
+      "unknown_accepted": 0.08197,
+      "unknown_accepted_near": 0.12392184606544118,
+      "unknown_accepted_far": 0.008124623060474807,
+      "auroc": 0.8271899999999999
+     },
+     "cross": {
+      "taught_accepted": 0.9765900000000001,
+      "episodes_below_90": 0.0355,
+      "accuracy": 0.87601,
+      "accepted_and_correct": 0.86113,
+      "unknown_accepted": 0.71341,
+      "unknown_accepted_near": 0.8809079781403559,
+      "unknown_accepted_far": 0.41758877496938795,
+      "auroc": 0.8271899999999999
+     },
+     "threshold": {
+      "same": 0.9000043570995331,
+      "cross": 0.815523773431778
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.41031,
+      "episodes_below_90": 0.991,
+      "accuracy": 0.86898,
+      "accepted_and_correct": 0.38081,
+      "unknown_accepted": 0.08548,
+      "unknown_accepted_near": 0.13154429183316982,
+      "unknown_accepted_far": 0.005940699557121768,
+      "auroc": 0.8272
+     },
+     "cross": {
+      "taught_accepted": 0.96899,
+      "episodes_below_90": 0.0795,
+      "accuracy": 0.86898,
+      "accepted_and_correct": 0.847,
+      "unknown_accepted": 0.70447,
+      "unknown_accepted_near": 0.8715065743820439,
+      "unknown_accepted_far": 0.41632265226915566,
+      "auroc": 0.8272
+     },
+     "threshold": {
+      "same": 0.9000043570995331,
+      "cross": 0.815523773431778
+     }
+    }
+   },
+   "nearest_k10": {
+    "same": {
+     "same": {
+      "taught_accepted": 0.9505300000000001,
+      "episodes_below_90": 0.0905,
+      "accuracy": 0.9654,
+      "accepted_and_correct": 0.92412,
+      "unknown_accepted": 0.32838,
+      "unknown_accepted_near": 0.49174983366600133,
+      "unknown_accepted_far": 0.045206291245103176,
+      "auroc": 0.940064
+     },
+     "cross": {
+      "taught_accepted": 0.9999,
+      "episodes_below_90": 0.0,
+      "accuracy": 0.9654,
+      "accepted_and_correct": 0.96532,
+      "unknown_accepted": 0.9168700000000001,
+      "unknown_accepted_near": 0.9828474828652105,
+      "unknown_accepted_far": 0.8024355076568599,
+      "auroc": 0.940064
+     },
+     "threshold": {
+      "same": 0.9144452810287476,
+      "cross": 0.8251638114452362
+     }
+    },
+    "indoor": {
+     "same": {
+      "taught_accepted": 0.25125000000000003,
+      "episodes_below_90": 0.997,
+      "accuracy": 0.89005,
+      "accepted_and_correct": 0.23998000000000003,
+      "unknown_accepted": 0.0371,
+      "unknown_accepted_near": 0.05715017730443663,
+      "unknown_accepted_far": 0.002037533512064343,
+      "auroc": 0.823822
+     },
+     "cross": {
+      "taught_accepted": 0.94626,
+      "episodes_below_90": 0.172,
+      "accuracy": 0.89005,
+      "accepted_and_correct": 0.8516,
+      "unknown_accepted": 0.6477999999999999,
+      "unknown_accepted_near": 0.8279570588801585,
+      "unknown_accepted_far": 0.33184091939391575,
+      "auroc": 0.823822
+     },
+     "threshold": {
+      "same": 0.9144452810287476,
+      "cross": 0.8251638114452362
+     }
+    },
+    "outdoor": {
+     "same": {
+      "taught_accepted": 0.29903,
+      "episodes_below_90": 0.998,
+      "accuracy": 0.89604,
+      "accepted_and_correct": 0.28558,
+      "unknown_accepted": 0.04705,
+      "unknown_accepted_near": 0.07185488171822943,
+      "unknown_accepted_far": 0.0034174936491401207,
+      "auroc": 0.834301
+     },
+     "cross": {
+      "taught_accepted": 0.97817,
+      "episodes_below_90": 0.028,
+      "accuracy": 0.89604,
+      "accepted_and_correct": 0.8811800000000001,
+      "unknown_accepted": 0.69902,
+      "unknown_accepted_near": 0.8738121050632588,
+      "unknown_accepted_far": 0.39033691540106363,
+      "auroc": 0.834301
+     },
+     "threshold": {
+      "same": 0.9144452810287476,
+      "cross": 0.8251638114452362
+     }
+    },
+    "2-session": {
+     "same": {
+      "taught_accepted": 0.32352000000000003,
+      "episodes_below_90": 0.9975,
+      "accuracy": 0.89209,
+      "accepted_and_correct": 0.30812,
+      "unknown_accepted": 0.050199999999999995,
+      "unknown_accepted_near": 0.0780472470149075,
+      "unknown_accepted_far": 0.0021080170484308776,
+      "auroc": 0.834425
+     },
+     "cross": {
+      "taught_accepted": 0.97055,
+      "episodes_below_90": 0.0755,
+      "accuracy": 0.89209,
+      "accepted_and_correct": 0.8702000000000001,
+      "unknown_accepted": 0.6958,
+      "unknown_accepted_near": 0.8714867734679715,
+      "unknown_accepted_far": 0.39272274870231916,
+      "auroc": 0.834425
+     },
+     "threshold": {
+      "same": 0.9144452810287476,
+      "cross": 0.8251638114452362
+     }
+    }
+   }
+  }
+ }
+}

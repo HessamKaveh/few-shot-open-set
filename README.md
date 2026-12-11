@@ -1,6 +1,6 @@
 # teachable: can a robot taught a few objects say "I don't know"?
 
-[![CI](https://github.com/HessamKaveh/few-shot-open-set/actions/workflows/ci.yml/badge.svg)](https://github.com/HessamKaveh/few-shot-open-set/actions/workflows/ci.yml) ![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24465855.svg)](https://doi.org/10.5281/zenodo.24465855)
+[![CI](https://github.com/HessamKaveh/teachable/actions/workflows/ci.yml/badge.svg)](https://github.com/HessamKaveh/teachable/actions/workflows/ci.yml) ![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24465855.svg)](https://doi.org/10.5281/zenodo.24465855)
 
 A user shows a robot five objects, a few images each, and the robot should recognise them later. It will also see objects nobody taught it, and then it should say "I don't know" instead of picking one of the five. **`teachable`** does this with a frozen foundation-model encoder (DINOv2 or CLIP), nearest-prototype recognition and a conformal acceptance threshold. The repository also holds the two studies behind it. Part 1 asks how well this works on CIFAR-100. Part 2 asks what happens with 50 real hand-held objects when the robot meets them in a different place from where it was taught.
 
@@ -11,7 +11,7 @@ A user shows a robot five objects, a few images each, and the robot should recog
 ## Quickstart
 
 ```bash
-pip install "teachable[encoders] @ git+https://github.com/HessamKaveh/few-shot-open-set"
+pip install "teachable[encoders] @ git+https://github.com/HessamKaveh/teachable"
 teachable teach "my mug" mug1.jpg mug2.jpg mug3.jpg mug4.jpg mug5.jpg --memory robot.npz
 teachable teach "screwdriver" driver*.jpg --memory robot.npz
 teachable recognise frame.jpg --memory robot.npz          # frame.jpg: my mug (score 0.63)   or   I don't know
@@ -243,7 +243,7 @@ If you use this code, please cite it (metadata in [`CITATION.cff`](CITATION.cff)
   year    = {2026},
   version = {2.0.0},
   doi     = {10.5281/zenodo.24465855},
-  url     = {https://github.com/HessamKaveh/few-shot-open-set},
+  url     = {https://github.com/HessamKaveh/teachable},
   license = {MIT}
 }
 ```

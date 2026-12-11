@@ -19,7 +19,7 @@ encoders = ["torch>=2.2", "torchvision", "transformers"]
 teachable = "teachable.cli:main"
 
 [project.urls]
-Repository = "https://github.com/HessamKaveh/few-shot-open-set"
+Repository = "https://github.com/HessamKaveh/teachable"
 
 [tool.setuptools]
 packages = ["teachable"]
